@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import { photoFraming } from '@/lib/photo-framing'
 import Image from 'next/image'
 import Link from 'next/link'
 import {
@@ -279,7 +280,7 @@ export default async function BlogPage() {
                   <TrackedWhatsAppLink href={`${WHATSAPP_URL}?text=${encodeURIComponent('Hi Penguin Academy, I have a question about your swim teacher courses.')}`} source="blog_index_guidance" className="mt-7 inline-flex items-center gap-2 rounded-full bg-cyan-300 px-6 py-3 font-bold text-[#071b2b] transition hover:bg-cyan-200">Ask the Academy <ArrowRight className="h-4 w-4" aria-hidden="true" /></TrackedWhatsAppLink>
                 </div>
                 <div className="relative min-h-[320px]">
-                  <Image src="/academy-ssi-learning-community.jpg" alt="Penguin Academy learning community with an SSI flag" fill sizes="(min-width: 1024px) 42vw, 100vw" className="object-cover" />
+                  <Image src="/academy-ssi-learning-community.jpg" alt="Penguin Academy learning community with an SSI flag" fill sizes="(min-width: 1024px) 42vw, 100vw" className="object-cover object-top" />
                   <div className="absolute inset-0 bg-gradient-to-r from-[#0b2438] via-transparent to-transparent" />
                 </div>
               </div>
@@ -387,7 +388,7 @@ function PostCard({ post, featured = false }: { post: BlogPost; featured?: boole
           alt={post.imageAlt || post.mainImage?.alt || post.title}
           fill
           sizes={featured ? '(min-width: 1024px) 55vw, 100vw' : '(min-width: 1024px) 33vw, 100vw'}
-          className={`object-cover transition duration-700 group-hover:scale-[1.02] ${post.imageUrl === '/academy-ssi-learning-community.jpg' ? 'object-top' : ''}`}
+          className={`object-cover transition duration-700 group-hover:scale-[1.02] ${photoFraming(post.imageUrl)}`}
         />
       </div>
       <article className="flex flex-col justify-center p-7 sm:p-9">

@@ -1,5 +1,6 @@
 import { sanityClient, urlFor } from '@/lib/sanity'
 import { PortableText } from '@portabletext/react'
+import { photoFraming } from '@/lib/photo-framing'
 import Image from 'next/image'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
@@ -220,7 +221,7 @@ function StaticArticle({ article }: { article: BlogArticle }) {
                 </div>
               </div>
               <div className="relative min-h-[340px] overflow-hidden rounded-[1.75rem] sm:min-h-[440px]">
-                <Image src={article.image} alt={article.imageAlt} fill priority sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
+                <Image src={article.image} alt={article.imageAlt} fill priority sizes="(min-width: 1024px) 45vw, 100vw" className={`object-cover ${photoFraming(article.image)}`} />
               </div>
             </div>
           </header>

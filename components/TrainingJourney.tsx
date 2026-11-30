@@ -1,4 +1,5 @@
 import { BookOpen, ClipboardCheck, GraduationCap, Waves } from 'lucide-react';
+import { photoFraming } from '@/lib/photo-framing'
 import Image from 'next/image';
 
 const steps = [
@@ -47,7 +48,7 @@ export default function TrainingJourney() {
                 alt="Instructor guiding swim teacher candidates during an in-water training session"
                 fill
                 sizes="(min-width: 1024px) 38vw, 100vw"
-                className="object-cover"
+                className={`object-cover ${photoFraming('/academy-instructor-development.jpg')}`}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#071b2b]/75 via-transparent to-transparent" />
               <figcaption className="absolute inset-x-0 bottom-0 p-6 font-semibold text-white">

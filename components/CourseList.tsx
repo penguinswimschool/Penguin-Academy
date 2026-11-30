@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import { photoFraming } from '@/lib/photo-framing'
 import Image from 'next/image';
 import { Award, Clock, Users, CheckCircle, GraduationCap, Baby, Package, Shield } from 'lucide-react';
 import { COURSE_DETAILS, COURSE_STANDARDS, FULL_REACT_RIGHT, whatsappEnquiryUrl } from '@/lib/approved-course-details';
@@ -37,7 +38,7 @@ const CourseList: React.FC = () => (
         {courses.map((course) => {
           return <article key={course.title} className={`group relative flex flex-col overflow-hidden rounded-2xl border transition duration-300 hover:shadow-[0_16px_40px_rgba(11,36,56,0.10)] ${course.bundle ? 'border-[#d2ae65] bg-[#0b2438] text-white' : 'border-slate-200/80 bg-white text-[#0b2438]'}`}>
             <div className="relative aspect-[16/10] overflow-hidden bg-slate-200">
-              <Image src={coursePhotos[course.path].src} alt={coursePhotos[course.path].alt} fill sizes="(min-width: 1280px) 380px, (min-width: 768px) 50vw, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
+              <Image src={coursePhotos[course.path].src} alt={coursePhotos[course.path].alt} fill sizes="(min-width: 1280px) 380px, (min-width: 768px) 50vw, 100vw" className={`object-cover transition-transform duration-500 group-hover:scale-[1.03] ${photoFraming(coursePhotos[course.path].src)}`} />
               {course.bundle && <span className="absolute left-5 top-5 rounded-full bg-[#f4e7ca] px-3 py-1.5 text-xs font-semibold text-[#0b2438]">Any two teacher courses</span>}
             </div>
             <div className="flex flex-1 flex-col p-6 sm:p-7">
