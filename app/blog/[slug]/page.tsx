@@ -16,10 +16,26 @@ import { organizationStructuredDataNode, websiteStructuredDataNode } from '@/lib
 const SITE_URL = 'https://www.swimcoachcertification.com'
 
 const relatedArticleSlugs: Record<string, string[]> = {
+  'questions-before-booking-ssi-swim-teacher-training': [
+    'ssi-swim-teacher-level-1-apprenticeship-singapore',
+    'travelling-singapore-swim-teacher-training-plan',
+  ],
+  'travelling-singapore-swim-teacher-training-plan': [
+    'questions-before-booking-ssi-swim-teacher-training',
+    'ssi-swim-teacher-level-1-apprenticeship-singapore',
+  ],
+  'choose-two-ssi-swim-teacher-courses-singapore': [
+    'ssi-swim-teacher-level-1-vs-level-2',
+    'baby-swimming-teacher-certification-singapore',
+  ],
+  'level-2-to-adult-swim-teacher-training-brief': [
+    'ssi-adult-swim-teacher-certification-singapore',
+    'choose-two-ssi-swim-teacher-courses-singapore',
+  ],
   'how-to-become-certified-swimming-instructor-singapore': [
     'ssi-vs-nroc-swimming-instructor-certification-singapore',
     'ssi-swim-teacher-level-1-requirements-cost-career-path',
-    'ssi-swim-teacher-level-1-apprenticeship-singapore',
+    'questions-before-booking-ssi-swim-teacher-training',
   ],
   'ssi-swim-teacher-level-1-requirements-cost-career-path': [
     'ssi-vs-nroc-swimming-instructor-certification-singapore',
@@ -39,10 +55,10 @@ const relatedArticleSlugs: Record<string, string[]> = {
   'ssi-swim-teacher-level-1-vs-level-2': [
     'ssi-swim-teacher-level-1-requirements-cost-career-path',
     'how-to-become-certified-swimming-instructor-singapore',
-    'ssi-adult-swim-teacher-certification-singapore',
+    'choose-two-ssi-swim-teacher-courses-singapore',
   ],
   'ssi-adult-swim-teacher-certification-singapore': [
-    'how-to-become-certified-swimming-instructor-singapore',
+    'level-2-to-adult-swim-teacher-training-brief',
     'ssi-swim-teacher-level-1-vs-level-2',
     'ssi-react-right-cpr-aed-oxygen-provider-explained',
   ],

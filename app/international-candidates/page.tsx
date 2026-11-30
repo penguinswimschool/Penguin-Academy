@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { BadgeCheck, CalendarCheck, CircleDollarSign, Globe2, MapPin, ShieldCheck } from 'lucide-react'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
@@ -133,7 +134,7 @@ export default function InternationalCandidatesPage() {
 
         <section className="bg-[#dff5f1] py-16 sm:py-24">
           <div className="mx-auto grid max-w-6xl gap-8 px-5 sm:px-8 lg:grid-cols-[0.42fr_0.58fr] lg:items-start">
-            <div><p className="text-sm font-bold uppercase tracking-[0.22em] text-teal-800">Enquiry checklist</p><h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] text-[#0b2438] sm:text-5xl">Help us give you an accurate answer.</h2><p className="mt-5 leading-8 text-slate-700">Send these details in your first message so the Academy can check the most suitable course, realistic schedule and completion arrangements.</p></div>
+            <div><p className="text-sm font-bold uppercase tracking-[0.22em] text-teal-800">Enquiry checklist</p><h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] text-[#0b2438] sm:text-5xl">Help us give you an accurate answer.</h2><p className="mt-5 leading-8 text-slate-700">Send these details in your first message so the Academy can check the most suitable course, realistic schedule and completion arrangements.</p><Link href="/blog/travelling-singapore-swim-teacher-training-plan" className="mt-4 inline-flex py-2 font-semibold text-teal-800 underline underline-offset-4">Plan your training around your travel dates</Link></div>
             <ol className="rounded-[2rem] bg-white p-7 shadow-[0_18px_55px_rgba(11,36,56,0.08)] sm:p-10">{checklist.map((item, index) => <li key={item} className="flex gap-4 border-b border-slate-100 py-4 first:pt-0 last:border-0 last:pb-0"><span className="flex h-8 w-8 flex-none items-center justify-center rounded-full bg-[#0b2438] text-sm font-bold text-white">{index + 1}</span><span className="pt-1 font-medium leading-6 text-slate-700">{item}</span></li>)}</ol>
           </div>
         </section>
