@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import { useEffect } from 'react';
 import { supabase } from '@/utils/supabase/client';
 import { Calendar, ChevronLeft, ChevronRight, MapPin, Clock, Users, MessageCircle, Award } from 'lucide-react';
-import { COURSE_DATE_ENQUIRY_URL, whatsappEnquiryUrl } from '@/lib/approved-course-details';
+import { COURSE_DATE_ENQUIRY_URL, WHATSAPP_URL } from '@/lib/approved-course-details';
 import { trackWhatsAppEnquiry } from '@/lib/analytics';
 import { formatLocalDate } from '@/lib/date-utils';
 
@@ -98,15 +98,8 @@ const CourseCalendar = () => {
   };
 
   const navigateMonth = (direction: 'prev' | 'next') => {
-    setCurrentDate(prev => {
-      const newDate = new Date(prev);
-      if (direction === 'prev') {
-        newDate.setMonth(prev.getMonth() - 1);
-      } else {
-        newDate.setMonth(prev.getMonth() + 1);
-      }
-      return newDate;
-    });
+    const offset = direction === 'next' ? 1 : -1;
+    setCurrentDate(prev => new Date(prev.getFullYear(), prev.getMonth() + offset, 1));
   };
 
   const renderCalendarDays = () => {
@@ -169,6 +162,7 @@ const CourseCalendar = () => {
     
     if (startDate === endDate) {
       return start.toLocaleDateString('en-US', {
+        timeZone: 'Asia/Singapore',
         weekday: 'long',
         year: 'numeric',
         month: 'long',
@@ -177,15 +171,24 @@ const CourseCalendar = () => {
     }
     
     return `${start.toLocaleDateString('en-US', {
+      timeZone: 'Asia/Singapore',
       weekday: 'short',
       month: 'short',
       day: 'numeric'
     })} - ${end.toLocaleDateString('en-US', {
+      timeZone: 'Asia/Singapore',
       weekday: 'short',
       month: 'short',
       day: 'numeric',
       year: 'numeric'
     })}`;
+  };
+
+  const sessionEnquiryUrl = (course: Course) => {
+    const dates = formatDateRange(course.start_date, course.end_date);
+    const time = course.start_time.slice(0, 5);
+    const message = `Hi Penguin Academy, I’m interested in ${course.title} (${dates}, ${time} Singapore time). Could you confirm availability?`;
+    return `${WHATSAPP_URL}?text=${encodeURIComponent(message)}`;
   };
 
   const getStatusColor = (available: number, total: number) => {
@@ -279,7 +282,7 @@ const CourseCalendar = () => {
               </span>
               <span className="mt-5 grid gap-3 text-sm text-slate-600">
                 <span className="flex items-start gap-3"><Calendar className="mt-0.5 h-4 w-4 flex-none text-teal-700" />{formatDateRange(course.start_date, course.end_date)}</span>
-                <span className="flex items-start gap-3"><Clock className="mt-0.5 h-4 w-4 flex-none text-teal-700" />{course.start_time} – {course.end_time}</span>
+                <span className="flex items-start gap-3"><Clock className="mt-0.5 h-4 w-4 flex-none text-teal-700" />{course.start_time.slice(0, 5)} – {course.end_time.slice(0, 5)} Singapore time</span>
                 <span className="flex items-start gap-3"><MapPin className="mt-0.5 h-4 w-4 flex-none text-teal-700" />{course.location}</span>
               </span>
               <span className="mt-5 inline-flex font-bold text-teal-800">View availability →</span>
@@ -383,7 +386,7 @@ const CourseCalendar = () => {
               </div>
               <div className="flex items-center gap-3 text-gray-600">
                 <Clock className="h-5 w-5 text-blue-600" />
-                <span>{selectedCourse.start_time} - {selectedCourse.end_time}</span>
+                <span>{selectedCourse.start_time.slice(0, 5)} – {selectedCourse.end_time.slice(0, 5)} Singapore time</span>
               </div>
               <div className="flex items-center gap-3 text-gray-600">
                 <MapPin className="h-5 w-5 text-blue-600" />
@@ -400,7 +403,7 @@ const CourseCalendar = () => {
             </div>
 
             <div className="flex flex-col gap-3 sm:flex-row">
-              <a href={whatsappEnquiryUrl(selectedCourse.title)} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_course_modal', courseName: selectedCourse.title })} className="flex-1 bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700 transition-colors text-center">Enquire on WhatsApp</a>
+              <a href={sessionEnquiryUrl(selectedCourse)} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_course_modal', courseName: selectedCourse.title })} className="flex-1 bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700 transition-colors text-center">Enquire on WhatsApp</a>
               <button 
                 type="button"
                 autoFocus
