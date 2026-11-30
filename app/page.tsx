@@ -19,7 +19,7 @@ import { SOCIAL_IMAGE, SOCIAL_IMAGE_METADATA } from '@/lib/social-metadata'
 
 export const metadata: Metadata = {
   title: 'Swimming Instructor Course Singapore | Penguin Academy',
-  description: 'Become a certified swim teacher in Singapore through SSI training, supervised practice and ongoing Penguin mentorship for eligible graduates. Compare pathways and SGD fees.',
+  description: 'Explore swimming instructor courses in Singapore. SSI Swim Teacher Level 1 costs SGD 1,688 with full React Right. Compare fees, training and supervised practice.',
   alternates: { canonical: 'https://www.swimcoachcertification.com/' },
   openGraph: {
     title: 'Swimming Instructor Course Singapore | Penguin Academy',
