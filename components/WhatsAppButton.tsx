@@ -5,11 +5,11 @@ import { FaWhatsapp } from "react-icons/fa";
 import { trackWhatsAppEnquiry } from '@/lib/analytics';
 import { WHATSAPP_URL } from '@/lib/approved-course-details';
 
-const WhatsAppButton: React.FC = () => {
+const WhatsAppButton = ({ href = WHATSAPP_URL }: { href?: string }) => {
   return (
     <div className="fixed bottom-[calc(env(safe-area-inset-bottom)+1rem)] right-4 z-40 sm:bottom-6 sm:right-6">
       <a
-        href={WHATSAPP_URL}
+        href={href}
         target="_blank"
         rel="noopener noreferrer"
         onClick={() => trackWhatsAppEnquiry({ source: 'floating_button' })}

@@ -3,6 +3,7 @@ import Footer from '@/components/Footer'
 import BookNowButton from '@/components/BookNowButton'
 import CourseMetaGrid from '@/components/CourseMetaGrid'
 import { Package, CheckCircle } from 'lucide-react'
+import CourseDatesLink from '@/components/CourseDatesLink'
 import Link from 'next/link'
 import {
   COURSE_DETAILS,
@@ -129,12 +130,11 @@ export default function PenguinProPathwayPage() {
                 >
                   Ask about this bundle on WhatsApp
                 </BookNowButton>
-                <Link
-                  href="/course-dates"
+                <CourseDatesLink
                   className="block w-full border-2 border-green-600 text-green-600 text-center py-3 rounded-lg font-semibold hover:bg-green-50 transition-colors"
                 >
                   View course dates
-                </Link>
+                </CourseDatesLink>
               </div>
             </div>
           </div>

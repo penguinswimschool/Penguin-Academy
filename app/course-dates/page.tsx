@@ -5,7 +5,8 @@ import Footer from '@/components/Footer'
 import InteriorPageHero from '@/components/InteriorPageHero'
 import CourseCalendar from '@/components/CourseCalendar'
 import WhatsAppButton from '@/components/WhatsAppButton'
-import { COURSE_DATE_ENQUIRY_URL } from '@/lib/approved-course-details'
+import { courseLinks } from '@/lib/course-navigation'
+import { COURSE_DATE_ENQUIRY_URL, WHATSAPP_URL } from '@/lib/approved-course-details'
 import { SOCIAL_IMAGE, SOCIAL_IMAGE_METADATA } from '@/lib/social-metadata'
 
 export const metadata: Metadata = {
@@ -16,22 +17,34 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image', title: 'SSI Swim Teacher Course Dates Singapore', description: 'Swim teacher courses run daily in Singapore. Check availability for your preferred course and date.', images: [SOCIAL_IMAGE] },
 }
 
-export default function CourseDatesPage() {
+export default async function CourseDatesPage({ searchParams }: {
+  searchParams: Promise<{ course?: string | string[] }>
+}) {
+  const { course } = await searchParams
+  const courseName = typeof course === 'string'
+    ? courseLinks.find(item => item.href === `/courses/${course}`)?.label
+    : undefined
+  const enquiryUrl = courseName
+    ? `${WHATSAPP_URL}?text=${encodeURIComponent(`Hi Penguin Academy, I would like to attend ${courseName} on [preferred date]. Could you confirm the time and availability?`)}`
+    : COURSE_DATE_ENQUIRY_URL
+
   return (
     <div className="min-h-screen bg-white">
       <Header />
       <main id="main-content">
-        <InteriorPageHero eyebrow="Course dates" title="Swim teacher courses run every day in Singapore." description="Choose a weekday or weekend and tell us which course you’d like to attend. We’ll confirm availability and the session time with you." primaryHref={COURSE_DATE_ENQUIRY_URL} primaryLabel="Check my preferred date" primaryTrackingSource="course_dates_hero" secondaryHref="#calendar" secondaryLabel="View calendar" />
+        <InteriorPageHero eyebrow="Course dates" title="Swim teacher courses run every day in Singapore." description={courseName
+          ? `Ask about a weekday or weekend for ${courseName}. We’ll confirm availability and the session time with you.`
+          : 'Choose a weekday or weekend and tell us which course you’d like to attend. We’ll confirm availability and the session time with you.'} primaryHref={enquiryUrl} primaryLabel="Check my preferred date" primaryTrackingSource="course_dates_hero" secondaryHref="#calendar" secondaryLabel="View calendar" />
         <section className="bg-[#f6f4ee] py-16 sm:py-20">
           <div className="mx-auto grid max-w-7xl gap-5 px-5 sm:px-8 md:grid-cols-3 lg:px-10">
             {[{ icon: CalendarCheck, title: 'Confirmed dates', text: 'Published sessions show the scheduled training date, time and available capacity.' }, { icon: Users, title: 'Small cohorts', text: 'Training is structured for 1–8 candidates, supporting focused learning and feedback.' }, { icon: MessageCircle, title: 'Flexible arrangements', text: 'If no date is listed, contact us to discuss candidate availability and instructor capacity.' }].map(({ icon: Icon, title, text }) => <article key={title} className="rounded-[1.5rem] border border-slate-200 bg-white p-7"><Icon className="h-7 w-7 text-teal-700" /><h2 className="mt-5 text-xl font-bold text-[#0b2438]">{title}</h2><p className="mt-3 leading-7 text-slate-600">{text}</p></article>)}
           </div>
         </section>
-        <CourseCalendar />
+        <CourseCalendar dateEnquiryUrl={enquiryUrl} />
         <section className="bg-[#dff5f1] py-16 sm:py-20"><div className="mx-auto max-w-5xl px-5 sm:px-8"><h2 className="text-3xl font-semibold tracking-tight text-[#0b2438]">Before your date is confirmed</h2><div className="mt-7 grid gap-4 sm:grid-cols-2">{['Choose the course pathway that matches your experience.', 'Share your preferred dates and availability with the Academy.', 'Review the course requirements and completion pathway.', 'Receive confirmation before making training arrangements.'].map(item=><p key={item} className="flex gap-3 rounded-2xl bg-white p-5 text-slate-700"><CheckCircle className="mt-0.5 h-5 w-5 flex-none text-teal-600" />{item}</p>)}</div></div></section>
       </main>
       <Footer />
-      <WhatsAppButton />
+      <WhatsAppButton href={courseName ? enquiryUrl : undefined} />
     </div>
   )
 }
