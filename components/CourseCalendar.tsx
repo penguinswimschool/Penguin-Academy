@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import { useEffect } from 'react';
 import { supabase } from '@/utils/supabase/client';
 import { Calendar, ChevronLeft, ChevronRight, MapPin, Clock, Users, MessageCircle, Award } from 'lucide-react';
-import { whatsappEnquiryUrl } from '@/lib/approved-course-details';
+import { COURSE_DATE_ENQUIRY_URL, whatsappEnquiryUrl } from '@/lib/approved-course-details';
 import { trackWhatsAppEnquiry } from '@/lib/analytics';
 import { formatLocalDate } from '@/lib/date-utils';
 
@@ -203,12 +203,12 @@ const CourseCalendar = () => {
             <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-teal-700 shadow-sm"><Calendar className="h-7 w-7" /></div>
             <p className="mt-6 text-sm font-bold uppercase tracking-[0.22em] text-teal-800">Confirmed sessions</p>
             <h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] text-[#0b2438] sm:text-5xl">Check the calendar or ask about a suitable date.</h2>
-            <p className="mx-auto mt-5 max-w-3xl text-lg leading-8 text-slate-600">Published sessions appear after the live calendar loads. If no date fits, share your preferred course and availability so Penguin Academy can explain the current options.</p>
+            <p className="mx-auto mt-5 max-w-3xl text-lg leading-8 text-slate-600">Training runs daily, including weekends. Send us your preferred course and date to check availability.</p>
             <div className="mt-7 flex items-center justify-center gap-3 text-sm text-slate-500" aria-live="polite">
               <div className="h-5 w-5 animate-spin rounded-full border-2 border-slate-200 border-b-teal-700" />
               Loading confirmed dates…
             </div>
-            <a href={whatsappEnquiryUrl('the next available course date')} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_loading_state', courseName: 'Course date enquiry' })} className="mt-7 inline-flex w-full justify-center rounded-full bg-[#0b2438] px-7 py-4 font-bold text-white transition hover:bg-teal-800 sm:w-auto">Ask about dates on WhatsApp</a>
+            <a href={COURSE_DATE_ENQUIRY_URL} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_loading_state', courseName: 'Course date enquiry' })} className="mt-7 inline-flex w-full justify-center rounded-full bg-[#0b2438] px-7 py-4 font-bold text-white transition hover:bg-teal-800 sm:w-auto">Ask about dates on WhatsApp</a>
           </div>
         </div>
       </section>
@@ -222,8 +222,8 @@ const CourseCalendar = () => {
           <div className="rounded-[2rem] border border-amber-200 bg-amber-50 px-7 py-12 text-center sm:px-14">
             <Calendar className="mx-auto h-12 w-12 text-amber-700" />
             <h2 className="mt-5 text-3xl font-semibold tracking-tight text-[#0b2438]">Course dates are temporarily unavailable.</h2>
-            <p className="mx-auto mt-4 max-w-2xl leading-7 text-slate-600">The calendar could not be loaded. Contact Penguin Academy to confirm the next available date before making arrangements.</p>
-            <a href={whatsappEnquiryUrl('the next available course date')} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_error_state', courseName: 'Course date enquiry' })} className="mt-7 inline-flex rounded-full bg-[#0b2438] px-7 py-4 font-bold text-white hover:bg-teal-800">Check dates on WhatsApp</a>
+            <p className="mx-auto mt-4 max-w-2xl leading-7 text-slate-600">Training runs daily. Message us with your preferred course and date while the calendar is unavailable.</p>
+            <a href={COURSE_DATE_ENQUIRY_URL} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_error_state', courseName: 'Course date enquiry' })} className="mt-7 inline-flex rounded-full bg-[#0b2438] px-7 py-4 font-bold text-white hover:bg-teal-800">Check dates on WhatsApp</a>
           </div>
         </div>
       </section>
@@ -239,9 +239,9 @@ const CourseCalendar = () => {
             <div className="relative">
               <div className="mx-auto mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-teal-700 shadow-sm"><Calendar className="h-7 w-7" /></div>
               <p className="text-sm font-bold uppercase tracking-[0.22em] text-teal-800">Plan your training</p>
-              <h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] text-[#0b2438] sm:text-5xl">Flexible course dates.</h2>
-              <p className="mx-auto mt-5 max-w-3xl text-lg leading-8 text-slate-600">Dates are arranged around candidate availability and instructor capacity. Confirmed sessions appear here; otherwise, speak with us to plan a suitable schedule.</p>
-              <a href={whatsappEnquiryUrl('the next available course date')} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_empty_state', courseName: 'Course date enquiry' })} className="mt-8 inline-flex w-full justify-center rounded-full bg-[#0b2438] px-7 py-4 font-bold text-white transition hover:bg-teal-800 sm:w-auto">Check dates on WhatsApp</a>
+              <h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] text-[#0b2438] sm:text-5xl">Courses run every day.</h2>
+              <p className="mx-auto mt-5 max-w-3xl text-lg leading-8 text-slate-600">You can request a weekday or weekend. Message us with your preferred course and date so we can confirm a place.</p>
+              <a href={COURSE_DATE_ENQUIRY_URL} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_empty_state', courseName: 'Course date enquiry' })} className="mt-8 inline-flex w-full justify-center rounded-full bg-[#0b2438] px-7 py-4 font-bold text-white transition hover:bg-teal-800 sm:w-auto">Check dates on WhatsApp</a>
             </div>
           </div>
         </div>
@@ -258,7 +258,7 @@ const CourseCalendar = () => {
             Course <span className="text-blue-600">Calendar</span>
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            View upcoming course schedules and enquire about SSI teacher training. Select a course to review its details and availability.
+            Training runs daily. Select a listed session to see its details, or contact us about your preferred course and date.
           </p>
         </div>
 
