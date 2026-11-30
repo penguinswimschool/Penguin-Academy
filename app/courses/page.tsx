@@ -76,8 +76,26 @@ export default function CoursesPage() {
           <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
             <p className="text-sm font-bold uppercase tracking-[0.22em] text-cyan-300">Side-by-side guide</p>
             <h2 id="course-comparison-heading" className="mt-4 text-3xl font-semibold tracking-[-0.04em] sm:text-5xl">Requirements, duration and SGD fees.</h2>
-            <p id="course-comparison-help" className="mt-5 max-w-3xl text-lg leading-8 text-slate-300">SSI’s recommended hours describe the complete programme—not only the instructor-led session. Swipe the table on smaller screens, or focus it and use the left and right arrow keys.</p>
-            <div role="region" aria-labelledby="course-comparison-heading" aria-describedby="course-comparison-help" tabIndex={0} className="mt-10 overflow-x-auto rounded-2xl border border-white/10 bg-white/5">
+            <p id="course-comparison-help" className="mt-5 max-w-3xl text-lg leading-8 text-slate-300">SSI’s recommended hours cover the full programme, including the instructor-led session.</p>
+            <ul aria-labelledby="course-comparison-heading" className="mt-8 grid gap-4 sm:grid-cols-2 lg:hidden">
+              {comparison.map(row => (
+                <li key={row.href} className="min-w-0 rounded-2xl border border-white/15 bg-white/5 p-4">
+                  <div className="flex items-baseline justify-between gap-3">
+                    <h3 className="font-bold">
+                      <Link href={row.href} className="underline decoration-cyan-300/50 underline-offset-4 hover:text-cyan-200">{row.course}</Link>
+                    </h3>
+                    <span className="shrink-0 whitespace-nowrap font-bold text-cyan-200">{row.fee}</span>
+                  </div>
+                  <p className="mt-1 text-sm text-slate-300">{row.suited}</p>
+                  <dl className="mt-4 grid grid-cols-[auto_1fr] gap-x-3 gap-y-2 border-t border-white/10 pt-3 text-sm">
+                    <dt className="text-slate-300">Prerequisite</dt><dd>{row.prerequisite}</dd>
+                    <dt className="text-slate-300">Recommended total</dt><dd>{row.hours}</dd>
+                    <dt className="text-slate-300">Apprenticeship</dt><dd>{row.apprenticeship}</dd>
+                  </dl>
+                </li>
+              ))}
+            </ul>
+            <div role="region" aria-labelledby="course-comparison-heading" aria-describedby="course-comparison-help" tabIndex={0} className="mt-10 hidden overflow-x-auto rounded-2xl border border-white/10 bg-white/5 lg:block">
               <table className="w-full min-w-[920px] text-left text-sm">
                 <caption className="sr-only">Compare SSI course prerequisites, recommended hours, apprenticeships and Penguin Academy fees.</caption>
                 <thead className="border-b border-white/10 bg-white/5 text-cyan-200">
