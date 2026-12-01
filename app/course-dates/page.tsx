@@ -34,17 +34,17 @@ export default async function CourseDatesPage({ searchParams }: {
       <main id="main-content">
         <InteriorPageHero eyebrow="Course dates" title="Swim teacher courses run every day in Singapore." description={courseName
           ? `Ask about a weekday or weekend for ${courseName}. We’ll confirm availability and the session time with you.`
-          : 'Choose a weekday or weekend and tell us which course you’d like to attend. We’ll confirm availability and the session time with you.'} primaryHref={enquiryUrl} primaryLabel="Check my preferred date" primaryTrackingSource="course_dates_hero" secondaryHref="#calendar" secondaryLabel="View calendar" />
+          : 'Choose a weekday or weekend and tell us which course you’d like to attend. We’ll confirm availability and the session time with you.'} primaryHref={enquiryUrl} primaryLabel="Check my preferred date" primaryTrackingSource="course_dates_hero" primaryCourseName={courseName} secondaryHref="#calendar" secondaryLabel="View calendar" />
         <section className="bg-[#f6f4ee] py-16 sm:py-20">
           <div className="mx-auto grid max-w-7xl gap-5 px-5 sm:px-8 md:grid-cols-3 lg:px-10">
             {[{ icon: CalendarCheck, title: 'Confirmed dates', text: 'Published sessions show the scheduled training date, time and available capacity.' }, { icon: Users, title: 'Small cohorts', text: 'Training is structured for 1–8 candidates, supporting focused learning and feedback.' }, { icon: MessageCircle, title: 'Flexible arrangements', text: 'If no date is listed, contact us to discuss candidate availability and instructor capacity.' }].map(({ icon: Icon, title, text }) => <article key={title} className="rounded-[1.5rem] border border-slate-200 bg-white p-7"><Icon className="h-7 w-7 text-teal-700" /><h2 className="mt-5 text-xl font-bold text-[#0b2438]">{title}</h2><p className="mt-3 leading-7 text-slate-600">{text}</p></article>)}
           </div>
         </section>
-        <CourseCalendar dateEnquiryUrl={enquiryUrl} />
+        <CourseCalendar courseName={courseName} dateEnquiryUrl={enquiryUrl} />
         <section className="bg-[#dff5f1] py-16 sm:py-20"><div className="mx-auto max-w-5xl px-5 sm:px-8"><h2 className="text-3xl font-semibold tracking-tight text-[#0b2438]">Before your date is confirmed</h2><div className="mt-7 grid gap-4 sm:grid-cols-2">{['Choose the course pathway that matches your experience.', 'Share your preferred dates and availability with the Academy.', 'Review the course requirements and completion pathway.', 'Receive confirmation before making training arrangements.'].map(item=><p key={item} className="flex gap-3 rounded-2xl bg-white p-5 text-slate-700"><CheckCircle className="mt-0.5 h-5 w-5 flex-none text-teal-600" />{item}</p>)}</div></div></section>
       </main>
       <Footer />
-      <WhatsAppButton href={courseName ? enquiryUrl : undefined} />
+      <WhatsAppButton courseName={courseName} href={courseName ? enquiryUrl : undefined} />
     </div>
   )
 }
