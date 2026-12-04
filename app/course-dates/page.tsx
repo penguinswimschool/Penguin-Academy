@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { CalendarCheck, CheckCircle, MessageCircle, Users } from 'lucide-react'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
@@ -24,8 +25,12 @@ export default async function CourseDatesPage({ searchParams }: {
   const courseName = typeof course === 'string'
     ? courseLinks.find(item => item.href === `/courses/${course}`)?.label
     : undefined
+  const isLevelOne = course === 'ssi-swim-teacher-level-1'
+  const availabilityQuestion = isLevelOne
+    ? 'Could you confirm the training time and let me know when I could attend the supervised lessons?'
+    : 'Could you confirm the time and availability?'
   const enquiryUrl = courseName
-    ? `${WHATSAPP_URL}?text=${encodeURIComponent(`Hi Penguin Academy, I would like to attend ${courseName} on [preferred date]. Could you confirm the time and availability?`)}`
+    ? `${WHATSAPP_URL}?text=${encodeURIComponent(`Hi Penguin Academy, I would like to attend ${courseName} on [preferred date]. ${availabilityQuestion}`)}`
     : COURSE_DATE_ENQUIRY_URL
 
   return (
@@ -37,7 +42,20 @@ export default async function CourseDatesPage({ searchParams }: {
           : 'Choose a weekday or weekend and tell us which course you’d like to attend. We’ll confirm availability and the session time with you.'} primaryHref={enquiryUrl} primaryLabel="Check my preferred date" primaryTrackingSource="course_dates_hero" primaryCourseName={courseName} secondaryHref="#calendar" secondaryLabel="View calendar" />
         <section className="bg-[#f6f4ee] py-16 sm:py-20">
           <div className="mx-auto grid max-w-7xl gap-5 px-5 sm:px-8 md:grid-cols-3 lg:px-10">
-            {[{ icon: CalendarCheck, title: 'Confirmed dates', text: 'Published sessions show the scheduled training date, time and available capacity.' }, { icon: Users, title: 'Small cohorts', text: 'Training is structured for 1–8 candidates, supporting focused learning and feedback.' }, { icon: MessageCircle, title: 'Flexible arrangements', text: 'If no date is listed, contact us to discuss candidate availability and instructor capacity.' }].map(({ icon: Icon, title, text }) => <article key={title} className="rounded-[1.5rem] border border-slate-200 bg-white p-7"><Icon className="h-7 w-7 text-teal-700" /><h2 className="mt-5 text-xl font-bold text-[#0b2438]">{title}</h2><p className="mt-3 leading-7 text-slate-600">{text}</p></article>)}
+            {[
+              { icon: CalendarCheck, title: 'Confirmed dates', text: 'Published sessions show the scheduled training date, time and available capacity.' },
+              { icon: Users, title: 'Small cohorts', text: 'Training is structured for 1–8 candidates, supporting focused learning and feedback.' },
+              isLevelOne
+                ? { icon: MessageCircle, title: 'Plan your supervised lessons', text: 'When you request your training day, tell us which other days you can attend supervised teaching practice.', guide: '/blog/ssi-swim-teacher-level-1-apprenticeship-singapore' }
+                : { icon: MessageCircle, title: 'Flexible arrangements', text: 'If no date is listed, contact us to discuss candidate availability and instructor capacity.' },
+            ].map(({ icon: Icon, title, text, guide }) => (
+              <article key={title} className="rounded-[1.5rem] border border-slate-200 bg-white p-7">
+                <Icon className="h-7 w-7 text-teal-700" />
+                <h2 className="mt-5 text-xl font-bold text-[#0b2438]">{title}</h2>
+                <p className="mt-3 leading-7 text-slate-600">{text}</p>
+                {guide && <Link href={guide} className="mt-3 inline-flex py-1 font-semibold text-teal-800 underline underline-offset-4">See the Level 1 apprenticeship requirements</Link>}
+              </article>
+            ))}
           </div>
         </section>
         <CourseCalendar courseName={courseName} dateEnquiryUrl={enquiryUrl} />
