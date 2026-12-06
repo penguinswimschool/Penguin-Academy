@@ -62,7 +62,7 @@ export default async function CourseDatesPage({ searchParams }: {
         <section className="bg-[#dff5f1] py-16 sm:py-20"><div className="mx-auto max-w-5xl px-5 sm:px-8"><h2 className="text-3xl font-semibold tracking-tight text-[#0b2438]">Before your date is confirmed</h2><div className="mt-7 grid gap-4 sm:grid-cols-2">{['Choose the course pathway that matches your experience.', 'Share your preferred dates and availability with the Academy.', 'Review the course requirements and completion pathway.', 'Receive confirmation before making training arrangements.'].map(item=><p key={item} className="flex gap-3 rounded-2xl bg-white p-5 text-slate-700"><CheckCircle className="mt-0.5 h-5 w-5 flex-none text-teal-600" />{item}</p>)}</div></div></section>
       </main>
       <Footer />
-      <WhatsAppButton courseName={courseName} href={courseName ? enquiryUrl : undefined} />
+      <WhatsAppButton courseName={courseName} href={enquiryUrl} />
     </div>
   )
 }
