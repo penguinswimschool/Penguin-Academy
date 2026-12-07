@@ -3,6 +3,7 @@ import Footer from '@/components/Footer'
 import BookNowButton from '@/components/BookNowButton'
 import CourseMetaGrid from '@/components/CourseMetaGrid'
 import { Package, CheckCircle } from 'lucide-react'
+import CourseDatesLink from '@/components/CourseDatesLink'
 import Link from 'next/link'
 import {
   COURSE_DETAILS,
@@ -78,6 +79,8 @@ export default function PenguinProPathwayPage() {
                   Choose any two teacher courses: Level 1, Level 2, Baby Swim Teacher, or Adult Swim Teacher. Each selected course includes one instructor-led day (9am–6pm) at our {COURSE_DETAILS.venue} venue and the applicable training and assessment pathway. Certification follows successful completion of every programme-specific requirement. {COURSE_DETAILS.format}
                 </p>
 
+                <Link href="/blog/choose-two-ssi-swim-teacher-courses-singapore" className="mb-6 inline-flex py-2 font-semibold text-blue-700 underline underline-offset-4">Which two swim teacher courses should I choose?</Link>
+
                 <CourseMetaGrid recommendedDuration="Varies by the 2 courses selected" minimumAge="18+" liveTraining="2 instructor-led days" />
 
                 <div className="bg-blue-50 p-6 rounded-lg mb-8">
@@ -127,12 +130,11 @@ export default function PenguinProPathwayPage() {
                 >
                   Ask about this bundle on WhatsApp
                 </BookNowButton>
-                <Link
-                  href="/course-dates"
+                <CourseDatesLink
                   className="block w-full border-2 border-green-600 text-green-600 text-center py-3 rounded-lg font-semibold hover:bg-green-50 transition-colors"
                 >
                   View course dates
-                </Link>
+                </CourseDatesLink>
               </div>
             </div>
           </div>

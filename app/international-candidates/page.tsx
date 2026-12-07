@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { BadgeCheck, CalendarCheck, CircleDollarSign, Globe2, MapPin, ShieldCheck } from 'lucide-react'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
@@ -101,10 +102,11 @@ const checklist = [
   'Any accessibility, language or scheduling needs',
 ]
 
-const faqs = [
+const faqs: [string, string, { href: string; label: string; sectionId?: string }?][] = [
   ['Are international candidates welcome?', 'Yes. International candidates are welcome to enquire about Penguin Academy courses in Singapore. Availability, prerequisites and the complete training plan must be confirmed before travel is booked.'],
   ['Do you offer a six-month full-time swimming diploma?', 'Our currently published courses are SSI swim teacher certification pathways. The course list does not include a six-month full-time diploma. Please confirm the qualification you need before making study or immigration plans.'],
   ['Are the published fees in Singapore dollars?', 'Yes. All Penguin Academy prices are stated in SGD. Personal flights, accommodation, insurance, meals, local transport and immigration costs are not included unless expressly confirmed in writing.'],
+  ['Can I complete the Baby Swim Teacher course during a one-week visit?', 'Ask us to check your travel dates before booking flights. SSI recommends 8–10 hours for the Baby Swim Teacher programme. Your plan also needs to allow for full React Right, assessments and four supervised baby swim lessons. We can review which sessions fit your visit and what you would still need to complete.', { sectionId: 'baby-swim-teacher-one-week', href: '/course-dates?course=baby-and-me-swim-teacher', label: 'Check Baby Swim Teacher dates for my visit' }],
   ['Can I complete the certification fully online?', 'Do not plan on a fully online pathway. SSI digital learning may form part of a programme, but practical training, assessments and programme-specific completion requirements also apply.'],
   ['Will the qualification be accepted in my country?', 'Requirements differ by employer, facility and jurisdiction. Candidates should obtain confirmation from the relevant organisation before enrolment. Penguin Academy does not promise universal acceptance.'],
   ['Can Penguin Academy arrange my visa or accommodation?', 'Penguin Academy does not provide immigration advice and does not guarantee visas, entry approval, travel or accommodation. Candidates remain responsible for their own arrangements.'],
@@ -132,13 +134,15 @@ export default function InternationalCandidatesPage() {
 
         <section className="bg-[#dff5f1] py-16 sm:py-24">
           <div className="mx-auto grid max-w-6xl gap-8 px-5 sm:px-8 lg:grid-cols-[0.42fr_0.58fr] lg:items-start">
-            <div><p className="text-sm font-bold uppercase tracking-[0.22em] text-teal-800">Enquiry checklist</p><h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] text-[#0b2438] sm:text-5xl">Help us give you an accurate answer.</h2><p className="mt-5 leading-8 text-slate-700">Send these details in your first message so the Academy can check the most suitable course, realistic schedule and completion arrangements.</p></div>
+            <div><p className="text-sm font-bold uppercase tracking-[0.22em] text-teal-800">Enquiry checklist</p><h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] text-[#0b2438] sm:text-5xl">Help us give you an accurate answer.</h2><p className="mt-5 leading-8 text-slate-700">Send these details in your first message so the Academy can check the most suitable course, realistic schedule and completion arrangements.</p><Link href="/blog/travelling-singapore-swim-teacher-training-plan" className="mt-4 inline-flex py-2 font-semibold text-teal-800 underline underline-offset-4">Plan your training around your travel dates</Link></div>
             <ol className="rounded-[2rem] bg-white p-7 shadow-[0_18px_55px_rgba(11,36,56,0.08)] sm:p-10">{checklist.map((item, index) => <li key={item} className="flex gap-4 border-b border-slate-100 py-4 first:pt-0 last:border-0 last:pb-0"><span className="flex h-8 w-8 flex-none items-center justify-center rounded-full bg-[#0b2438] text-sm font-bold text-white">{index + 1}</span><span className="pt-1 font-medium leading-6 text-slate-700">{item}</span></li>)}</ol>
           </div>
         </section>
 
         <section className="bg-white py-16 sm:py-24">
-          <div className="mx-auto max-w-5xl px-5 sm:px-8"><p className="text-sm font-bold uppercase tracking-[0.22em] text-teal-700">International candidate FAQ</p><h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] text-[#0b2438] sm:text-5xl">Questions to settle before travelling.</h2><div className="mt-10 divide-y divide-slate-200 border-y border-slate-200">{faqs.map(([question, answer]) => <section key={question} className="py-7"><h3 className="text-lg font-bold text-[#0b2438]">{question}</h3><p className="mt-3 leading-7 text-slate-600">{answer}</p></section>)}</div></div>
+          <div className="mx-auto max-w-5xl px-5 sm:px-8"><p className="text-sm font-bold uppercase tracking-[0.22em] text-teal-700">International candidate FAQ</p><h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] text-[#0b2438] sm:text-5xl">Questions to settle before travelling.</h2><div className="mt-10 divide-y divide-slate-200 border-y border-slate-200">{faqs.map(([question, answer, link]) => <section key={question} id={link?.sectionId} className="scroll-mt-24 py-7"><h3 className="text-lg font-bold text-[#0b2438]">{question}</h3><p className="mt-3 leading-7 text-slate-600">{answer}</p>
+              {link && <Link href={link.href} className="mt-3 inline-flex py-1 font-semibold text-teal-800 underline underline-offset-4">{link.label}</Link>}
+            </section>)}</div></div>
         </section>
 
         <section className="bg-[#071b2b] py-16 text-white sm:py-20"><div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 px-5 sm:px-8 lg:flex-row lg:items-end"><div><p className="text-sm font-bold uppercase tracking-[0.22em] text-cyan-300">Before you book travel</p><h2 className="mt-4 max-w-3xl text-3xl font-semibold tracking-[-0.04em] sm:text-5xl">Get your course plan confirmed in writing.</h2><p className="mt-5 max-w-2xl leading-7 text-slate-300">Share your country, intended course and travel window. We will explain what can be confirmed and what you must verify independently.</p></div><TrackedWhatsAppLink href={`${WHATSAPP_URL}?text=${message}`} source="international_final" candidateSegment="international" className="inline-flex flex-none rounded-full bg-cyan-300 px-7 py-4 font-bold text-[#071b2b] hover:bg-cyan-200">WhatsApp the Academy</TrackedWhatsAppLink></div></section>

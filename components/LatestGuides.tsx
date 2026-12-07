@@ -1,3 +1,4 @@
+import { photoFraming } from '@/lib/photo-framing'
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
@@ -20,7 +21,7 @@ export default function LatestGuides() {
           {articles.map((article) => (
             <article key={article.slug} className="group border-b border-[#ccd5cf] pb-7">
               <Link href={`/blog/${article.slug}`} className="block">
-                <div className="relative aspect-[3/2] overflow-hidden rounded-xl bg-slate-200"><Image src={article.image} alt={article.imageAlt} fill sizes="(min-width: 1024px) 380px, (min-width: 768px) 33vw, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.03]" /></div>
+                <div className="relative aspect-[3/2] overflow-hidden rounded-xl bg-slate-200"><Image src={article.image} alt={article.imageAlt} fill sizes="(min-width: 1024px) 380px, (min-width: 768px) 33vw, 100vw" className={`object-cover transition-transform duration-500 group-hover:scale-[1.03] ${photoFraming(article.image)}`} /></div>
                 <p className="mt-5 text-xs font-semibold tracking-wide text-teal-800">{article.category} · {article.readTime}</p>
                 <h3 className="academy-display mt-3 text-2xl leading-snug text-[#0b2438] transition group-hover:text-teal-800">{article.title}</h3>
                 <p className="mt-3 text-sm leading-6 text-slate-600">{article.excerpt}</p>

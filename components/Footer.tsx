@@ -3,6 +3,7 @@ import React from 'react';
 import { GOOGLE_REVIEWS_URL } from '@/lib/approved-course-details';
 import { Mail, MapPin, Phone } from 'lucide-react';
 import Image from 'next/image';
+import CourseDatesLink from '@/components/CourseDatesLink'
 import Link from 'next/link';
 
 const Footer: React.FC = () => {
@@ -39,7 +40,7 @@ const Footer: React.FC = () => {
             <ul className="space-y-3 text-sm text-slate-400">
               <li><Link href="/about" className="transition-colors hover:text-white">About Academy</Link></li>
               <li><Link href="/courses" className="transition-colors hover:text-white">All Courses</Link></li>
-              <li><Link href="/course-dates" className="transition-colors hover:text-white">Course Dates</Link></li>
+              <li><CourseDatesLink className="transition-colors hover:text-white">Course Dates</CourseDatesLink></li>
               <li><Link href="/swimming-coach-career-singapore" className="transition-colors hover:text-white">Swimming Coach Career</Link></li>
               <li><Link href="/international-candidates" className="transition-colors hover:text-white">International Candidates</Link></li>
               <li><Link href="/blog" className="transition-colors hover:text-white">Training Guides</Link></li>

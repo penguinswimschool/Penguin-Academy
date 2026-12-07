@@ -1,7 +1,7 @@
 export const COURSE_DETAILS = {
   liveDay: '1 instructor-led day',
   hours: '9am - 6pm',
-  schedule: 'Flexible dates by arrangement; confirmed dates are shown when available',
+  schedule: 'Daily, including weekends. Contact us to confirm your preferred course and date',
   capacity: '1-8 Students',
   venue: 'CBD / Central Singapore',
   format: 'Training is conducted in person in Singapore. International candidates are welcome to enquire; any overseas delivery or apprenticeship arrangement must be confirmed in writing and is not guaranteed.',
@@ -10,6 +10,7 @@ export const COURSE_DETAILS = {
 
 export const WHATSAPP_NUMBER = '6589094395';
 export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}`;
+export const COURSE_DATE_ENQUIRY_URL = WHATSAPP_URL + '?text=' + encodeURIComponent('Hi Penguin Academy, I would like to attend [course] on [date]. Could you confirm the time and availability?');
 export const FULL_REACT_RIGHT = 'Full SSI React Right: First Aid & CPR, AED Provider and Oxygen Provider';
 
 export const COURSE_STANDARDS = {

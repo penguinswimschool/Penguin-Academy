@@ -3,17 +3,11 @@
 import React, { useEffect, useRef, useState } from 'react'
 import { ChevronDown, Menu, X } from 'lucide-react'
 import Image from 'next/image'
+import CourseDatesLink from '@/components/CourseDatesLink'
 import Link from 'next/link'
 
-const courseLinks = [
-  { href: '/courses', label: 'View all courses', description: 'Compare every pathway' },
-  { href: '/courses/penguin-pro-swim-teacher-pathway', label: 'Penguin Pro Bundle', description: 'Choose any 2 teacher courses' },
-  { href: '/courses/ssi-swim-teacher-level-1', label: 'SSI Swim Teacher Level 1', description: 'Foundation pathway' },
-  { href: '/courses/ssi-swim-teacher-level-2', label: 'SSI Swim Teacher Level 2', description: 'Advanced progression' },
-  { href: '/courses/baby-and-me-swim-teacher', label: 'SSI Baby Swim Teacher', description: 'Parent-child teaching' },
-  { href: '/courses/ssi-adult-swim-teacher', label: 'SSI Adult Swim Teacher', description: 'Adult learner pathway' },
-  { href: '/courses/react-right-cpr-aed-first-aid', label: 'Full SSI React Right', description: 'First Aid, CPR, AED & Oxygen' },
-]
+import { courseLinks } from '@/lib/course-navigation'
+
 
 const Header: React.FC = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -72,7 +66,7 @@ const Header: React.FC = () => {
                 </div>
               </div>
             </div>
-            <Link href="/course-dates" className="font-medium text-slate-200 transition-colors hover:text-cyan-300">Course Dates</Link>
+            <CourseDatesLink className="font-medium text-slate-200 transition-colors hover:text-cyan-300">Course Dates</CourseDatesLink>
             <Link href="/swimming-coach-career-singapore" className="font-medium text-slate-200 transition-colors hover:text-cyan-300">Career</Link>
             <Link href="/blog" className="font-medium text-slate-200 transition-colors hover:text-cyan-300">Guides</Link>
           </nav>
@@ -104,7 +98,7 @@ const Header: React.FC = () => {
                 </div>
               )}
             </div>
-            <Link href="/course-dates" onClick={closeMenus} className="block rounded-xl px-3 py-3 text-slate-200 hover:bg-white/5 hover:text-cyan-300">Course Dates</Link>
+            <CourseDatesLink onClick={closeMenus} className="block rounded-xl px-3 py-3 text-slate-200 hover:bg-white/5 hover:text-cyan-300">Course Dates</CourseDatesLink>
             <Link href="/swimming-coach-career-singapore" onClick={closeMenus} className="block rounded-xl px-3 py-3 text-slate-200 hover:bg-white/5 hover:text-cyan-300">Swimming Coach Career</Link>
             <Link href="/blog" onClick={closeMenus} className="block rounded-xl px-3 py-3 text-slate-200 hover:bg-white/5 hover:text-cyan-300">Guides</Link>
             <Link href="/contact" onClick={closeMenus} className="mt-3 block w-full rounded-full bg-[#c8e9e4] px-5 py-3 text-center font-bold text-[#071b2b] transition hover:bg-white">Contact</Link>

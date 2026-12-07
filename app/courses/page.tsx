@@ -58,7 +58,25 @@ export default function CoursesPage() {
       <main id="main-content">
         <InteriorPageHero eyebrow="Professional pathways" title="SSI Swim Teacher Courses in Singapore" description="Compare each SSI pathway by prerequisite, recommended total hours, apprenticeship and SGD fee. Every SGD 1,688 teacher course includes full SSI React Right." primaryHref="#compare" primaryLabel="Compare courses" secondaryHref="/course-dates" secondaryLabel="View course dates" />
 
-        <section className="border-b border-slate-200 bg-[#f6f4ee] py-10 sm:py-14"><div className="mx-auto max-w-5xl px-5 sm:px-8"><p className="text-lg leading-8 text-slate-700"><strong className="text-[#0b2438]">Direct answer:</strong> Penguin Academy offers SSI Swim Teacher Level 1, Level 2, Baby Swim Teacher, Adult Swim Teacher and full SSI React Right training in Singapore. Compare the learner groups, prerequisites and supervised teaching requirements below to choose your course. Each teacher course is SGD 1,688 and includes First Aid & CPR, AED Provider and Oxygen Provider. Any two teacher courses cost SGD 2,888; standalone full React Right costs SGD 100.</p></div></section>
+        <section aria-labelledby="course-choice-heading" className="border-b border-slate-200 bg-[#f6f4ee] py-10 sm:py-14">
+          <div className="mx-auto max-w-5xl px-5 sm:px-8">
+            <h2 id="course-choice-heading" className="text-2xl font-semibold tracking-tight text-[#0b2438] sm:text-3xl">Which SSI swim teacher course should I choose?</h2>
+            <p className="mt-4 text-lg leading-8 text-slate-700">
+              For Aquatike and Beginner programmes, start with <Link href="/courses/ssi-swim-teacher-level-1" className="font-semibold text-teal-800 underline underline-offset-4">SSI Swim Teacher Level 1</Link>. If you already hold Level 1 and want to teach Intermediate and Advanced programmes, choose <Link href="/courses/ssi-swim-teacher-level-2" className="font-semibold text-teal-800 underline underline-offset-4">SSI Swim Teacher Level 2</Link>.
+            </p>
+            <p className="mt-4 text-lg leading-8 text-slate-700">
+              For parent-child programmes, explore <Link href="/courses/baby-and-me-swim-teacher" className="font-semibold text-teal-800 underline underline-offset-4">Baby Swim Teacher</Link>. For adult learners, explore <Link href="/courses/ssi-adult-swim-teacher" className="font-semibold text-teal-800 underline underline-offset-4">Adult Swim Teacher</Link>. For First Aid &amp; CPR, AED and Oxygen Provider training, choose <Link href="/courses/react-right-cpr-aed-first-aid" className="font-semibold text-teal-800 underline underline-offset-4">full SSI React Right</Link>.
+            </p>
+            <p className="mt-4 leading-7 text-slate-700">Teacher-course candidates must be at least 18; React Right candidates must be at least 12. Level 2 requires Level 1 certification. Confirm your suitability and all applicable learning, assessment and apprenticeship requirements before choosing dates.</p>
+            <p className="mt-4 leading-7 text-slate-700">Penguin Academy offers SSI Swim Teacher Level 1, Level 2, Baby Swim Teacher, Adult Swim Teacher and full SSI React Right training in Singapore. Compare the learner groups, prerequisites and supervised teaching requirements below to choose your course. Each teacher course is SGD 1,688 and includes First Aid & CPR, AED Provider and Oxygen Provider. Any two teacher courses cost SGD 2,888; standalone full React Right costs SGD 100.</p>
+            <nav aria-label="Course planning" className="mt-6 flex flex-wrap gap-x-6 gap-y-3">
+              <Link href="#compare" className="inline-flex min-h-12 items-center font-semibold text-teal-800 underline underline-offset-4">Compare requirements and fees</Link>
+              <Link href="#certification-pathway" className="inline-flex min-h-12 items-center font-semibold text-teal-800 underline underline-offset-4">Read the full training pathway</Link>
+              <Link href="/course-dates" className="inline-flex min-h-12 items-center font-semibold text-teal-800 underline underline-offset-4">Check course dates</Link>
+              <TrackedWhatsAppLink href={comparisonGuidanceUrl} source="courses_choice_guidance" className="inline-flex min-h-12 items-center rounded-full bg-[#0b2438] px-6 py-3 text-center font-semibold text-white hover:bg-[#12344d]">Ask about my course</TrackedWhatsAppLink>
+            </nav>
+          </div>
+        </section>
 
         <section className="bg-white py-16 sm:py-24"><div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10"><div className="max-w-3xl"><p className="text-sm font-bold uppercase tracking-[0.22em] text-teal-700">Find your starting point</p><h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] text-[#0b2438] sm:text-5xl">Compare SSI swim teacher pathways.</h2></div><div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-5">{choices.map(({ icon: Icon, title, course, note, href }) => <Link key={title} href={href} className="group rounded-[1.5rem] border border-slate-200 bg-[#f7f8f6] p-6 transition hover:-translate-y-1 hover:border-teal-300 hover:shadow-lg"><span className="flex h-11 w-11 items-center justify-center rounded-xl bg-white text-teal-700 shadow-sm"><Icon className="h-5 w-5" /></span><h3 className="mt-5 font-bold text-[#0b2438]">{title}</h3><p className="mt-3 text-sm font-semibold text-teal-800 group-hover:text-teal-600">{course}</p><p className="mt-2 text-sm leading-6 text-slate-600">{note}</p></Link>)}</div><Link href="/blog/ssi-swim-teacher-level-1-vs-level-2" className="mt-8 inline-flex items-center font-semibold text-teal-800 underline decoration-teal-300 underline-offset-4 transition hover:text-teal-600">Unsure between Level 1 and Level 2? Compare the pathways →</Link></div></section>
 
@@ -66,8 +84,26 @@ export default function CoursesPage() {
           <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
             <p className="text-sm font-bold uppercase tracking-[0.22em] text-cyan-300">Side-by-side guide</p>
             <h2 id="course-comparison-heading" className="mt-4 text-3xl font-semibold tracking-[-0.04em] sm:text-5xl">Requirements, duration and SGD fees.</h2>
-            <p id="course-comparison-help" className="mt-5 max-w-3xl text-lg leading-8 text-slate-300">SSI’s recommended hours describe the complete programme—not only the instructor-led session. Swipe the table on smaller screens, or focus it and use the left and right arrow keys.</p>
-            <div role="region" aria-labelledby="course-comparison-heading" aria-describedby="course-comparison-help" tabIndex={0} className="mt-10 overflow-x-auto rounded-2xl border border-white/10 bg-white/5">
+            <p id="course-comparison-help" className="mt-5 max-w-3xl text-lg leading-8 text-slate-300">SSI’s recommended hours cover the full programme, including the instructor-led session.</p>
+            <ul aria-labelledby="course-comparison-heading" className="mt-8 grid gap-4 sm:grid-cols-2 lg:hidden">
+              {comparison.map(row => (
+                <li key={row.href} className="min-w-0 rounded-2xl border border-white/15 bg-white/5 p-4">
+                  <div className="flex items-baseline justify-between gap-3">
+                    <h3 className="font-bold">
+                      <Link href={row.href} className="underline decoration-cyan-300/50 underline-offset-4 hover:text-cyan-200">{row.course}</Link>
+                    </h3>
+                    <span className="shrink-0 whitespace-nowrap font-bold text-cyan-200">{row.fee}</span>
+                  </div>
+                  <p className="mt-1 text-sm text-slate-300">{row.suited}</p>
+                  <dl className="mt-4 grid grid-cols-[auto_1fr] gap-x-3 gap-y-2 border-t border-white/10 pt-3 text-sm">
+                    <dt className="text-slate-300">Prerequisite</dt><dd>{row.prerequisite}</dd>
+                    <dt className="text-slate-300">Recommended total</dt><dd>{row.hours}</dd>
+                    <dt className="text-slate-300">Apprenticeship</dt><dd>{row.apprenticeship}</dd>
+                  </dl>
+                </li>
+              ))}
+            </ul>
+            <div role="region" aria-labelledby="course-comparison-heading" aria-describedby="course-comparison-help" tabIndex={0} className="mt-10 hidden overflow-x-auto rounded-2xl border border-white/10 bg-white/5 lg:block">
               <table className="w-full min-w-[920px] text-left text-sm">
                 <caption className="sr-only">Compare SSI course prerequisites, recommended hours, apprenticeships and Penguin Academy fees.</caption>
                 <thead className="border-b border-white/10 bg-white/5 text-cyan-200">
@@ -97,7 +133,7 @@ export default function CoursesPage() {
           </div>
         </section>
 
-        <section className="bg-white py-16 sm:py-24"><div className="mx-auto grid max-w-7xl gap-8 px-5 sm:px-8 lg:grid-cols-2 lg:px-10"><div className="rounded-[2rem] bg-[#dff5f1] p-8 sm:p-10"><p className="text-sm font-bold uppercase tracking-[0.2em] text-teal-800">The complete pathway</p><h2 className="mt-4 text-3xl font-semibold tracking-tight text-[#0b2438]">One training day is not the whole certification.</h2><ol className="mt-7 space-y-4 text-slate-700">{['Complete the applicable SSI digital learning.', 'Attend instructor-led knowledge and practical training.', 'Complete the Candidate Water Fitness Evaluation when required by the current standard.', 'Pass the required theory, practical and final assessments.', 'Complete the programme-specific supervised apprenticeship.'].map((step, index) => <li key={step} className="flex gap-4"><span className="flex h-7 w-7 flex-none items-center justify-center rounded-full bg-teal-700 text-sm font-bold text-white">{index + 1}</span><span className="leading-7">{step}</span></li>)}</ol></div><div className="rounded-[2rem] border border-slate-200 p-8 sm:p-10"><p className="text-sm font-bold uppercase tracking-[0.2em] text-teal-700">Important distinction</p><h2 className="mt-4 text-3xl font-semibold tracking-tight text-[#0b2438]">Certification and work-setting requirements are separate.</h2><p className="mt-5 leading-7 text-slate-600">Requirements depend on where you plan to teach. ActiveSG coaching requires valid NROC status and a Usage Permit. SportSG’s Sports Education Programme requires NROC-certified coaches; swimming coaches in that programme also need valid SwimSafer certification, and MOE registration applies where stated. Private employers and venues may impose their own requirements.</p><Link href="/blog/ssi-vs-nroc-swimming-instructor-certification-singapore" className="mt-7 inline-flex font-bold text-teal-700 hover:text-teal-600">Compare SSI and NROC pathways →</Link></div></div></section>
+        <section id="certification-pathway" className="scroll-mt-24 bg-white py-16 sm:py-24"><div className="mx-auto grid max-w-7xl gap-8 px-5 sm:px-8 lg:grid-cols-2 lg:px-10"><div className="rounded-[2rem] bg-[#dff5f1] p-8 sm:p-10"><p className="text-sm font-bold uppercase tracking-[0.2em] text-teal-800">The complete pathway</p><h2 className="mt-4 text-3xl font-semibold tracking-tight text-[#0b2438]">Complete your swim teacher certification.</h2><ol className="mt-7 space-y-4 text-slate-700">{['Complete the applicable SSI digital learning.', 'Attend instructor-led knowledge and practical training.', 'Complete the Candidate Water Fitness Evaluation when required by the current standard.', 'Pass the required theory, practical and final assessments.', 'Complete the programme-specific supervised apprenticeship.'].map((step, index) => <li key={step} className="flex gap-4"><span className="flex h-7 w-7 flex-none items-center justify-center rounded-full bg-teal-700 text-sm font-bold text-white">{index + 1}</span><span className="leading-7">{step}</span></li>)}</ol><p className="mt-6 leading-7 text-slate-700">For full SSI React Right, complete the applicable learning, practical scenarios, academic assessments and final exams. A swim-teaching apprenticeship is not required.</p></div><div className="rounded-[2rem] border border-slate-200 p-8 sm:p-10"><p className="text-sm font-bold uppercase tracking-[0.2em] text-teal-700">Important distinction</p><h2 className="mt-4 text-3xl font-semibold tracking-tight text-[#0b2438]">Certification and work-setting requirements are separate.</h2><p className="mt-5 leading-7 text-slate-600">Requirements depend on where you plan to teach. ActiveSG coaching requires valid NROC status and a Usage Permit. SportSG’s Sports Education Programme requires NROC-certified coaches; swimming coaches in that programme also need valid SwimSafer certification, and MOE registration applies where stated. Private employers and venues may impose their own requirements.</p><Link href="/blog/ssi-vs-nroc-swimming-instructor-certification-singapore" className="mt-7 inline-flex font-bold text-teal-700 hover:text-teal-600">Compare SSI and NROC pathways →</Link></div></div></section>
 
         <div id="course-list"><CourseList /></div>
 
@@ -107,6 +143,7 @@ export default function CoursesPage() {
           ['SSI Level 1 vs Level 2', '/blog/ssi-swim-teacher-level-1-vs-level-2'],
           ['React Right: CPR, AED and Oxygen Provider explained', '/blog/ssi-react-right-cpr-aed-oxygen-provider-explained'],
           ['Baby swimming teacher certification in Singapore', '/blog/baby-swimming-teacher-certification-singapore'],
+          ['Adult Swim Teacher requirements and apprenticeship', '/blog/ssi-adult-swim-teacher-certification-singapore'],
           ['SSI vs NROC: which pathway fits your goal?', '/blog/ssi-vs-nroc-swimming-instructor-certification-singapore'],
         ].map(([label, href]) => <Link key={href} href={href} className="font-semibold text-teal-800 hover:text-teal-600">{label} →</Link>)}</div></div></div></section>
 
