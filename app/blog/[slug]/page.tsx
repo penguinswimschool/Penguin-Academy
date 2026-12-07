@@ -230,6 +230,14 @@ function StaticArticle({ article }: { article: BlogArticle }) {
             <section aria-label="Direct answer" className="rounded-[1.5rem] border border-cyan-200 bg-cyan-50 p-7 sm:p-9">
               <div className="flex items-center gap-3 text-sm font-bold uppercase tracking-[0.16em] text-teal-800"><BookOpenCheck className="h-5 w-5" aria-hidden="true" />Direct answer</div>
               <p className="mt-5 text-xl leading-9 text-[#0b2438]">{article.directAnswer}</p>
+              {article.slug === 'baby-swimming-teacher-certification-singapore' && (
+                <p className="mt-5 text-lg leading-8 text-[#0b2438]">
+                  Looking for a swimming instructor course in Singapore? For parent-child teaching,{' '}
+                  <Link href="/courses/baby-and-me-swim-teacher" className="font-bold text-teal-800 underline underline-offset-4 hover:text-teal-700">view SSI Baby Swim Teacher course details</Link>.
+                  {' '}For other learner groups,{' '}
+                  <Link href="/courses" className="font-bold text-teal-800 underline underline-offset-4 hover:text-teal-700">compare all SSI swim teacher courses and fees</Link> before choosing your pathway.
+                </p>
+              )}
             </section>
 
             <dl className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
