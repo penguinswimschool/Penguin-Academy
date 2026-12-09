@@ -104,7 +104,7 @@ const checklist = [
 
 const faqs: [string, string, { href: string; label: string; sectionId?: string }?][] = [
   ['Are international candidates welcome?', 'Yes. International candidates are welcome to enquire about Penguin Academy courses in Singapore. Availability, prerequisites and the complete training plan must be confirmed before travel is booked.'],
-  ['Do you offer a six-month full-time swimming diploma?', 'Our currently published courses are SSI swim teacher certification pathways. The course list does not include a six-month full-time diploma. Please confirm the qualification you need before making study or immigration plans.'],
+  ['Do you offer a six-month full-time swimming diploma?', 'Our currently published courses are SSI swim teacher certification pathways. The course list does not include a six-month full-time diploma. Please confirm the qualification you need before making study or immigration plans.', { href: '/courses#compare', label: 'Compare course durations and supervised teaching requirements' }],
   ['Are the published fees in Singapore dollars?', 'Yes. All Penguin Academy prices are stated in SGD. Personal flights, accommodation, insurance, meals, local transport and immigration costs are not included unless expressly confirmed in writing.'],
   ['Can I complete the Baby Swim Teacher course during a one-week visit?', 'Ask us to check your travel dates before booking flights. SSI recommends 8–10 hours for the Baby Swim Teacher programme. Your plan also needs to allow for full React Right, assessments and four supervised baby swim lessons. We can review which sessions fit your visit and what you would still need to complete.', { sectionId: 'baby-swim-teacher-one-week', href: '/course-dates?course=baby-and-me-swim-teacher', label: 'Check Baby Swim Teacher dates for my visit' }],
   ['Can I complete the certification fully online?', 'Do not plan on a fully online pathway. SSI digital learning may form part of a programme, but practical training, assessments and programme-specific completion requirements also apply.'],
@@ -114,18 +114,18 @@ const faqs: [string, string, { href: string; label: string; sectionId?: string }
 ]
 
 export default function InternationalCandidatesPage() {
-  const message = encodeURIComponent('Hi Penguin Academy, I am an international candidate interested in SSI swim teacher training in Singapore. My country is [country], my preferred course is [course], and my travel window is [dates]. Please advise on the complete pathway and SGD fees.')
+  const enquiryUrl = WHATSAPP_URL + '?text=' + encodeURIComponent('Hi Penguin Academy, I’m based in [city or country] and interested in [course]. My preferred training dates are [dates]. Could you share the course fee in SGD and help me plan the practical sessions?')
 
   return (
     <div className="min-h-screen bg-[#f6f4ee]">
       <StructuredData data={internationalCandidatesStructuredData} />
       <Header />
       <main id="main-content">
-        <InteriorPageHero eyebrow="Train in Singapore" title="International candidates are welcome." description="Plan your Penguin Academy pathway with clear SGD pricing, in-person requirements and practical checks before you arrange travel." primaryHref={`${WHATSAPP_URL}?text=${message}`} primaryLabel="Discuss your training plan" primaryTrackingSource="international_hero" primaryCandidateSegment="international" secondaryHref="/courses" secondaryLabel="Compare courses" />
+        <InteriorPageHero eyebrow="Train in Singapore" title="International candidates are welcome." description="Already living in Singapore or planning a visit? Compare SSI swim teacher course fees in SGD and see which parts of your training take place in person." primaryHref={enquiryUrl} primaryLabel="Discuss your training plan" primaryTrackingSource="international_hero" primaryCandidateSegment="international" secondaryHref="/courses" secondaryLabel="Compare courses" />
 
         <section className="bg-white py-16 sm:py-24">
           <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
-            <div className="max-w-3xl"><p className="text-sm font-bold uppercase tracking-[0.22em] text-teal-700">Plan with confidence</p><h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] text-[#0b2438] sm:text-5xl">What to confirm before booking.</h2><p className="mt-5 text-lg leading-8 text-slate-600">We welcome enquiries from candidates outside Singapore. Because certification and employment requirements can differ by country, the safest approach is to confirm your entire pathway in writing before paying for travel.</p></div>
+            <div className="max-w-3xl"><p className="text-sm font-bold uppercase tracking-[0.22em] text-teal-700">Plan with confidence</p><h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] text-[#0b2438] sm:text-5xl">What to confirm before booking.</h2><p className="mt-5 text-lg leading-8 text-slate-600">Tell us which learners you want to teach and when you can attend in Singapore. If you plan to travel for the course, ask us to confirm the practical sessions in writing before booking your trip.</p></div>
             <div className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
               {planningPoints.map(({ icon: Icon, title, text }) => <article key={title} className="rounded-[1.5rem] border border-slate-200 bg-[#f7f8f6] p-7"><span className="flex h-11 w-11 items-center justify-center rounded-xl bg-white text-teal-700 shadow-sm"><Icon className="h-5 w-5" /></span><h3 className="mt-5 text-xl font-bold text-[#0b2438]">{title}</h3><p className="mt-3 leading-7 text-slate-600">{text}</p></article>)}
             </div>
@@ -140,15 +140,15 @@ export default function InternationalCandidatesPage() {
         </section>
 
         <section className="bg-white py-16 sm:py-24">
-          <div className="mx-auto max-w-5xl px-5 sm:px-8"><p className="text-sm font-bold uppercase tracking-[0.22em] text-teal-700">International candidate FAQ</p><h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] text-[#0b2438] sm:text-5xl">Questions to settle before travelling.</h2><div className="mt-10 divide-y divide-slate-200 border-y border-slate-200">{faqs.map(([question, answer, link]) => <section key={question} id={link?.sectionId} className="scroll-mt-24 py-7"><h3 className="text-lg font-bold text-[#0b2438]">{question}</h3><p className="mt-3 leading-7 text-slate-600">{answer}</p>
+          <div className="mx-auto max-w-5xl px-5 sm:px-8"><p className="text-sm font-bold uppercase tracking-[0.22em] text-teal-700">International candidate FAQ</p><h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] text-[#0b2438] sm:text-5xl">Questions about studying in Singapore.</h2><div className="mt-10 divide-y divide-slate-200 border-y border-slate-200">{faqs.map(([question, answer, link]) => <section key={question} id={link?.sectionId} className="scroll-mt-24 py-7"><h3 className="text-lg font-bold text-[#0b2438]">{question}</h3><p className="mt-3 leading-7 text-slate-600">{answer}</p>
               {link && <Link href={link.href} className="mt-3 inline-flex py-1 font-semibold text-teal-800 underline underline-offset-4">{link.label}</Link>}
             </section>)}</div></div>
         </section>
 
-        <section className="bg-[#071b2b] py-16 text-white sm:py-20"><div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 px-5 sm:px-8 lg:flex-row lg:items-end"><div><p className="text-sm font-bold uppercase tracking-[0.22em] text-cyan-300">Before you book travel</p><h2 className="mt-4 max-w-3xl text-3xl font-semibold tracking-[-0.04em] sm:text-5xl">Get your course plan confirmed in writing.</h2><p className="mt-5 max-w-2xl leading-7 text-slate-300">Share your country, intended course and travel window. We will explain what can be confirmed and what you must verify independently.</p></div><TrackedWhatsAppLink href={`${WHATSAPP_URL}?text=${message}`} source="international_final" candidateSegment="international" className="inline-flex flex-none rounded-full bg-cyan-300 px-7 py-4 font-bold text-[#071b2b] hover:bg-cyan-200">WhatsApp the Academy</TrackedWhatsAppLink></div></section>
+        <section className="bg-[#071b2b] py-16 text-white sm:py-20"><div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 px-5 sm:px-8 lg:flex-row lg:items-end"><div><p className="text-sm font-bold uppercase tracking-[0.22em] text-cyan-300">Course enquiries</p><h2 className="mt-4 max-w-3xl text-3xl font-semibold tracking-[-0.04em] sm:text-5xl">Get your course plan confirmed in writing.</h2><p className="mt-5 max-w-2xl leading-7 text-slate-300">Tell us where you’re based, which course interests you and when you can train. We can help you plan the in-person sessions.</p></div><TrackedWhatsAppLink href={enquiryUrl} source="international_final" candidateSegment="international" className="inline-flex flex-none rounded-full bg-cyan-300 px-7 py-4 font-bold text-[#071b2b] hover:bg-cyan-200">WhatsApp the Academy</TrackedWhatsAppLink></div></section>
       </main>
       <Footer />
-      <WhatsAppButton />
+      <WhatsAppButton href={enquiryUrl} candidateSegment="international" />
     </div>
   )
 }
