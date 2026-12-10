@@ -26,7 +26,8 @@ export interface BlogArticle {
   sources: Array<{ label: string; url: string }>
   internalLinks?: Array<{ label: string; href: string }>
   courseHref: string
-  courseName: string
+  courseLinkLabel: string
+  enquiryCourseName?: string
   whatsappMessage: string
 }
 
@@ -159,7 +160,7 @@ export const blogArticles: BlogArticle[] = [
     }
   ],
   "courseHref": "/courses/ssi-swim-teacher-level-1",
-  "courseName": "Review Level 1 course arrangements",
+  "courseLinkLabel": "Review Level 1 course arrangements",
   "whatsappMessage": "Hi Penguin Academy, please help me confirm the completion pathway, dates and inclusions for my chosen SSI swim teacher course."
 },
 {
@@ -304,7 +305,8 @@ export const blogArticles: BlogArticle[] = [
     }
   ],
   "courseHref": "/courses/penguin-pro-swim-teacher-pathway",
-  "courseName": "Explore the two-course bundle",
+  "courseLinkLabel": "Explore the two-course bundle",
+  "enquiryCourseName": "Penguin Pro Bundle",
   "whatsappMessage": "Hi Penguin Academy, please help me choose two SSI teacher courses for my current qualifications and intended learner group."
 },
   {
@@ -409,7 +411,7 @@ export const blogArticles: BlogArticle[] = [
       { label: 'Information for international candidates', href: '/international-candidates' },
     ],
     courseHref: '/courses/ssi-swim-teacher-level-1',
-    courseName: 'Explore SSI Swim Teacher Level 1',
+    courseLinkLabel: 'Explore SSI Swim Teacher Level 1',
     whatsappMessage: 'Hi Penguin Academy, I would like advice on becoming a certified swimming instructor in Singapore.',
   },
   {
@@ -504,7 +506,8 @@ export const blogArticles: BlogArticle[] = [
       { label: 'View upcoming course dates', href: '/course-dates' },
     ],
     courseHref: '/courses/ssi-swim-teacher-level-1',
-    courseName: 'View Level 1 course details',
+    courseLinkLabel: 'View Level 1 course details',
+    enquiryCourseName: 'SSI Swim Teacher Level 1',
     whatsappMessage: 'Hi Penguin Academy, I would like to know more about SSI Swim Teacher Level 1.',
   },
   {
@@ -603,7 +606,8 @@ export const blogArticles: BlogArticle[] = [
       { label: 'View upcoming course dates', href: '/course-dates' },
     ],
     courseHref: '/courses/react-right-cpr-aed-first-aid',
-    courseName: 'View full React Right course',
+    courseLinkLabel: 'View full React Right course',
+    enquiryCourseName: 'Full SSI React Right',
     whatsappMessage: 'Hi Penguin Academy, I would like to know more about full SSI React Right training.',
   },
   {
@@ -699,7 +703,8 @@ export const blogArticles: BlogArticle[] = [
       { label: 'Review information for international candidates', href: '/international-candidates' },
     ],
     courseHref: '/courses/baby-and-me-swim-teacher',
-    courseName: 'View SSI Baby Swim Teacher course details',
+    courseLinkLabel: 'View SSI Baby Swim Teacher course details',
+    enquiryCourseName: 'SSI Baby Swim Teacher',
     whatsappMessage: 'Hi Penguin Academy, I would like to know more about SSI Baby Swim Teacher certification.',
   },
   {
@@ -796,7 +801,7 @@ export const blogArticles: BlogArticle[] = [
       { label: 'View upcoming course dates', href: '/course-dates' },
     ],
     courseHref: '/courses/penguin-pro-swim-teacher-pathway',
-    courseName: 'Compare the any-two-course bundle',
+    courseLinkLabel: 'Compare the any-two-course bundle',
     whatsappMessage: 'Hi Penguin Academy, please help me choose between SSI Swim Teacher Level 1 and Level 2.',
   },
   {
@@ -903,7 +908,8 @@ export const blogArticles: BlogArticle[] = [
       { label: 'Review information for international candidates', href: '/international-candidates' },
     ],
     courseHref: '/courses/ssi-adult-swim-teacher',
-    courseName: 'View SSI Adult Swim Teacher course details',
+    courseLinkLabel: 'View SSI Adult Swim Teacher course details',
+    enquiryCourseName: 'SSI Adult Swim Teacher',
     whatsappMessage: 'Hi Penguin Academy, I would like to know more about SSI Adult Swim Teacher certification.',
   },
   {
@@ -1040,7 +1046,7 @@ export const blogArticles: BlogArticle[] = [
       { label: 'Information for international candidates', href: '/international-candidates' },
     ],
     courseHref: '/courses/ssi-swim-teacher-level-1',
-    courseName: 'View SSI Swim Teacher Level 1',
+    courseLinkLabel: 'View SSI Swim Teacher Level 1',
     whatsappMessage: 'Hi Penguin Academy, I would like help comparing the SSI and NROC pathways for my teaching goals.',
   },
   {
@@ -1114,7 +1120,8 @@ export const blogArticles: BlogArticle[] = [
       { label: 'Information for international candidates', href: '/international-candidates' },
     ],
     courseHref: '/courses/ssi-swim-teacher-level-1',
-    courseName: 'Explore SSI Swim Teacher Level 1',
+    courseLinkLabel: 'Explore SSI Swim Teacher Level 1',
+    enquiryCourseName: 'SSI Swim Teacher Level 1',
     whatsappMessage: 'Hi Penguin Academy, please explain how the SSI Swim Teacher Level 1 apprenticeship is arranged.',
   },
 {
@@ -1278,7 +1285,7 @@ export const blogArticles: BlogArticle[] = [
     }
   ],
   "courseHref": "/international-candidates",
-  "courseName": "Review information for international candidates",
+  "courseLinkLabel": "Review information for international candidates",
   "whatsappMessage": "Hi Penguin Academy, I am considering travelling to Singapore for swim teacher training. Could you help me check the complete course and supervised-practice dates for my available window?"
 },
 {
@@ -1442,7 +1449,8 @@ export const blogArticles: BlogArticle[] = [
     }
   ],
   "courseHref": "/courses/ssi-adult-swim-teacher",
-  "courseName": "Plan your Adult Swim Teacher training",
+  "courseLinkLabel": "Plan your Adult Swim Teacher training",
+  "enquiryCourseName": "SSI Adult Swim Teacher",
   "whatsappMessage": "Hi Penguin Academy, I hold SSI Swim Teacher Level 2 and would like to discuss Adult Swim Teacher training. I can share my qualification details, adult-teaching goals and availability. Please confirm the pathway and complete training arrangements that apply to me."
 }
 ]

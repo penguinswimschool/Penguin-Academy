@@ -283,8 +283,8 @@ function StaticArticle({ article }: { article: BlogArticle }) {
               <h2 className="mt-4 text-3xl font-semibold tracking-[-0.03em]">Get the pathway details that apply to you.</h2>
               <p className="mt-4 max-w-3xl text-lg leading-8 text-slate-300">Review the verified course page or speak directly with Penguin Academy before enrolling.</p>
               <div className="mt-7 flex flex-wrap gap-3">
-                <Link href={article.courseHref} className="inline-flex items-center gap-2 rounded-full bg-cyan-300 px-6 py-3 font-bold text-[#071b2b] transition hover:bg-cyan-200">{article.courseName}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
-                <TrackedWhatsAppLink href={`${WHATSAPP_URL}?text=${encodeURIComponent(article.whatsappMessage)}`} source="blog_article_final" courseName={article.courseName} className="inline-flex items-center rounded-full border border-white/20 px-6 py-3 font-bold transition hover:bg-white/10">Ask on WhatsApp</TrackedWhatsAppLink>
+                <Link href={article.courseHref} className="inline-flex items-center gap-2 rounded-full bg-cyan-300 px-6 py-3 font-bold text-[#071b2b] transition hover:bg-cyan-200">{article.courseLinkLabel}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+                <TrackedWhatsAppLink href={`${WHATSAPP_URL}?text=${encodeURIComponent(article.whatsappMessage)}`} source="blog_article_final" courseName={article.enquiryCourseName} className="inline-flex items-center rounded-full border border-white/20 px-6 py-3 font-bold transition hover:bg-white/10">Ask on WhatsApp</TrackedWhatsAppLink>
               </div>
             </section>
 
