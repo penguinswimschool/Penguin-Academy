@@ -503,7 +503,7 @@ export const blogArticles: BlogArticle[] = [
       { label: 'Read the Singapore swimming-instructor pathway', href: '/blog/how-to-become-certified-swimming-instructor-singapore' },
       { label: 'Understand the Level 1 apprenticeship', href: '/blog/ssi-swim-teacher-level-1-apprenticeship-singapore' },
       { label: 'Compare SSI Level 1 and Level 2', href: '/blog/ssi-swim-teacher-level-1-vs-level-2' },
-      { label: 'View upcoming course dates', href: '/course-dates' },
+      { label: 'Check Level 1 training dates', href: '/course-dates?course=ssi-swim-teacher-level-1' },
     ],
     courseHref: '/courses/ssi-swim-teacher-level-1',
     courseLinkLabel: 'View Level 1 course details',
@@ -603,7 +603,7 @@ export const blogArticles: BlogArticle[] = [
       { label: 'View the full SSI React Right course', href: '/courses/react-right-cpr-aed-first-aid' },
       { label: 'Compare all SSI swim teacher courses', href: '/courses' },
       { label: 'Review the SSI Level 1 pathway', href: '/courses/ssi-swim-teacher-level-1' },
-      { label: 'View upcoming course dates', href: '/course-dates' },
+      { label: 'Check full SSI React Right dates', href: '/course-dates?course=react-right-cpr-aed-first-aid' },
     ],
     courseHref: '/courses/react-right-cpr-aed-first-aid',
     courseLinkLabel: 'View full React Right course',
@@ -1116,7 +1116,7 @@ export const blogArticles: BlogArticle[] = [
     ],
     internalLinks: [
       { label: 'Review the SSI Level 1 course', href: '/courses/ssi-swim-teacher-level-1' },
-      { label: 'Compare all SSI swim teacher courses', href: '/courses' },
+      { label: 'Ask about Level 1 training and supervised lesson dates', href: '/course-dates?course=ssi-swim-teacher-level-1' },
       { label: 'Information for international candidates', href: '/international-candidates' },
     ],
     courseHref: '/courses/ssi-swim-teacher-level-1',
@@ -1444,8 +1444,8 @@ export const blogArticles: BlogArticle[] = [
       "href": "/courses/ssi-adult-swim-teacher"
     },
     {
-      "label": "Check Academy course dates",
-      "href": "/course-dates"
+      "label": "Check Adult Swim Teacher dates",
+      "href": "/course-dates?course=ssi-adult-swim-teacher"
     }
   ],
   "courseHref": "/courses/ssi-adult-swim-teacher",
