@@ -18,8 +18,8 @@ export function trackWhatsAppEnquiry({ source, courseName, candidateSegment }: W
     event: 'whatsapp_click',
     contact_method: 'whatsapp',
     cta_source: source,
-    ...(courseName ? { course_name: courseName } : {}),
-    ...(candidateSegment ? { candidate_segment: candidateSegment } : {}),
+    course_name: courseName,
+    candidate_segment: candidateSegment,
     page_path: window.location.pathname,
   });
 }
