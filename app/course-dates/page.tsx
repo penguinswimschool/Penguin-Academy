@@ -19,27 +19,35 @@ export const metadata: Metadata = {
 }
 
 export default async function CourseDatesPage({ searchParams }: {
-  searchParams: Promise<{ course?: string | string[] }>
+  searchParams: Promise<{ course?: string | string[]; visit?: string | string[] }>
 }) {
-  const { course } = await searchParams
+  const { course, visit } = await searchParams
   const courseName = typeof course === 'string'
     ? courseLinks.find(item => item.href === `/courses/${course}`)?.label
     : undefined
   const isLevelOne = course === 'ssi-swim-teacher-level-1'
+  const isBabyVisit = course === 'baby-and-me-swim-teacher' && visit === 'international'
   const availabilityQuestion = isLevelOne
     ? 'Could you confirm the training time and let me know when I could attend the supervised lessons?'
     : 'Could you confirm the time and availability?'
+  const enquiryMessage = isBabyVisit
+    ? `Hi Penguin Academy, I’ll be in Singapore from [arrival date] to [departure date] for ${courseName}. Which training and supervised lesson dates are available during my visit?`
+    : `Hi Penguin Academy, I would like to attend ${courseName} on [preferred date]. ${availabilityQuestion}`
   const enquiryUrl = courseName
-    ? `${WHATSAPP_URL}?text=${encodeURIComponent(`Hi Penguin Academy, I would like to attend ${courseName} on [preferred date]. ${availabilityQuestion}`)}`
+    ? `${WHATSAPP_URL}?text=${encodeURIComponent(enquiryMessage)}`
     : COURSE_DATE_ENQUIRY_URL
+
+  const dateDescription = isBabyVisit
+    ? 'Share your arrival and departure dates so we can check which Baby Swim Teacher training and supervised lessons fit your visit.'
+    : courseName
+      ? `Ask about a weekday or weekend for ${courseName}. We’ll confirm availability and the session time with you.`
+      : 'Choose a weekday or weekend and tell us which course you’d like to attend. We’ll confirm availability and the session time with you.'
 
   return (
     <div className="min-h-screen bg-white">
       <Header />
       <main id="main-content">
-        <InteriorPageHero eyebrow="Course dates" title="Swim teacher courses run every day in Singapore." description={courseName
-          ? `Ask about a weekday or weekend for ${courseName}. We’ll confirm availability and the session time with you.`
-          : 'Choose a weekday or weekend and tell us which course you’d like to attend. We’ll confirm availability and the session time with you.'} primaryHref={enquiryUrl} primaryLabel="Check my preferred date" primaryTrackingSource="course_dates_hero" primaryCourseName={courseName} secondaryHref="#calendar" secondaryLabel="View calendar" />
+        <InteriorPageHero eyebrow="Course dates" title="Swim teacher courses run every day in Singapore." description={dateDescription} primaryHref={enquiryUrl} primaryLabel={isBabyVisit ? 'Check dates for my visit' : 'Check my preferred date'} primaryTrackingSource="course_dates_hero" primaryCourseName={courseName} secondaryHref="#calendar" secondaryLabel="View calendar" />
         <section className="bg-[#f6f4ee] py-16 sm:py-20">
           <div className="mx-auto grid max-w-7xl gap-5 px-5 sm:px-8 md:grid-cols-3 lg:px-10">
             {[
