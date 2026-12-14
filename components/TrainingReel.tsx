@@ -59,7 +59,6 @@ export default function TrainingReel() {
             loop
             playsInline
             preload="none"
-            poster="/academy-training-poster.jpg"
             aria-label="Real Penguin Academy pool training and guided coaching practice"
             onPlaying={() => {
               setHasStarted(true);
