@@ -260,6 +260,9 @@ function StaticArticle({ article }: { article: BlogArticle }) {
                       </table>
                     </div>
                   )}
+                  {section.link && (
+                    <Link href={section.link.href} className="mt-4 inline-flex py-2 font-semibold text-teal-800 underline underline-offset-4 hover:text-teal-950">{section.link.label}</Link>
+                  )}
                 </section>
               ))}
             </div>
