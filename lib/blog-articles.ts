@@ -1452,7 +1452,7 @@ export const blogArticles: BlogArticle[] = [
   ],
   "courseHref": "/international-candidates",
   "courseLinkLabel": "Review information for international candidates",
-  "whatsappMessage": "Hi Penguin Academy, I am considering travelling to Singapore for swim teacher training. Could you help me check the complete course and supervised-practice dates for my available window?"
+  "whatsappMessage": "Hi Penguin Academy, I’m interested in [course]. I’m planning to visit Singapore from [arrival date] to [departure date]. Which training and supervised lesson dates could fit my proposed visit?"
 },
 {
   "slug": "level-2-to-adult-swim-teacher-training-brief",
