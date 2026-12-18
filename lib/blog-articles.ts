@@ -15,6 +15,7 @@ export interface BlogArticle {
   sections: Array<{
     id: string
     title: string
+    link?: { label: string; href: string }
     paragraphs?: string[]
     bullets?: string[]
     comparison?: {
@@ -1124,6 +1125,7 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         id: 'ssi-level-one',
+        link: { label: 'View the SSI Swim Teacher Level 1 course', href: '/courses/ssi-swim-teacher-level-1' },
         title: 'What SSI Swim Teacher Level 1 covers',
         paragraphs: [
           'The current SSI standard sets a minimum candidate age of 18 and recommends 24–28 hours for completion. The programme prepares candidates to conduct SSI Aquatike I–III and Beginner I–III when they hold the applicable active status.',
@@ -1133,6 +1135,7 @@ export const blogArticles: BlogArticle[] = [
       },
       {
         id: 'nroc-pathway',
+        link: { label: 'Check NROC membership requirements with CoachSG', href: 'https://coachsg.sportsingapore.gov.sg/nroc' },
         title: 'What the SG-Coach and NROC pathway involves',
         paragraphs: [
           'CoachSG describes the usual SG-Coach Level 1 route as SG-Coach Theory Level 1, Foundational Sport Science and SG-Coach Technical Level 1 offered by the relevant National Sports Association. An SG-Coach Full Integration Level 1 route may also be available. Singapore Aquatics publishes the current swimming-coach training information for its pathway.',
