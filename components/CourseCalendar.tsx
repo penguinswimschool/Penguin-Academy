@@ -224,8 +224,8 @@ const CourseCalendar = ({ dateEnquiryUrl = COURSE_DATE_ENQUIRY_URL, courseName =
         <div className="mx-auto max-w-5xl px-5 sm:px-8">
           <div className="rounded-[2rem] border border-amber-200 bg-amber-50 px-7 py-12 text-center sm:px-14">
             <Calendar className="mx-auto h-12 w-12 text-amber-700" />
-            <h2 className="mt-5 text-3xl font-semibold tracking-tight text-[#0b2438]">Course dates are temporarily unavailable.</h2>
-            <p className="mx-auto mt-4 max-w-2xl leading-7 text-slate-600">Training runs daily. Message us with your preferred course and date while the calendar is unavailable.</p>
+            <h2 className="mt-5 text-3xl font-semibold tracking-tight text-[#0b2438]">Request your preferred training date</h2>
+            <p className="mx-auto mt-4 max-w-2xl leading-7 text-slate-600">The live calendar is temporarily unavailable. Training runs daily, including weekends. Send us your preferred dates so we can confirm the session time and place.</p>
             <a href={dateEnquiryUrl} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_error_state', courseName })} className="mt-7 inline-flex rounded-full bg-[#0b2438] px-7 py-4 font-bold text-white hover:bg-teal-800">Check dates on WhatsApp</a>
           </div>
         </div>
