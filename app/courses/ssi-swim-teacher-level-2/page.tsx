@@ -10,7 +10,11 @@ export const metadata = buildCourseMetadata({
 })
 
 const faqs = [
-  { question: 'What are the entry requirements for SSI Swim Teacher Level 2?', answer: 'Candidates must be at least 18 and hold SSI Swim Teacher Level 1 certification.' },
+  {
+    question: 'What are the entry requirements for SSI Swim Teacher Level 2?',
+    answer: 'Candidates must be at least 18 and hold SSI Swim Teacher Level 1 certification.',
+    link: { href: '/courses/ssi-swim-teacher-level-1', label: 'Explore SSI Swim Teacher Level 1' },
+  },
   { question: 'How long is the Level 2 course?', answer: 'SSI lists a recommended duration of 23–27 hours, including the applicable learning, assessment and practical requirements.' },
   { question: 'What apprenticeship is required?', answer: 'The pathway includes four supervised Intermediate lessons and two supervised Advanced lessons, with a recommended cumulative time of at least three hours.' },
   { question: 'How much does Level 2 cost?', answer: 'The Penguin Academy fee is SGD 1,688 and includes the full SSI React Right combination: First Aid & CPR, AED Provider and Oxygen Provider.' },
