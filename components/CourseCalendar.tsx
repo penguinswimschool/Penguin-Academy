@@ -1,439 +1,423 @@
-InVzZSBjbGllbnQiCmltcG9ydCBSZWFjdCwgeyB1c2VTdGF0ZSB9IGZyb20g
-J3JlYWN0JzsKaW1wb3J0IHsgdXNlRWZmZWN0IH0gZnJvbSAncmVhY3QnOwpp
-bXBvcnQgeyBzdXBhYmFzZSB9IGZyb20gJ0AvdXRpbHMvc3VwYWJhc2UvY2xp
-ZW50JzsKaW1wb3J0IHsgQ2FsZW5kYXIsIENoZXZyb25MZWZ0LCBDaGV2cm9u
-UmlnaHQsIE1hcFBpbiwgQ2xvY2ssIFVzZXJzLCBNZXNzYWdlQ2lyY2xlLCBB
-d2FyZCB9IGZyb20gJ2x1Y2lkZS1yZWFjdCc7CmltcG9ydCB7IENPVVJTRV9E
-QVRFX0VOUVVJUllfVVJMLCBXSEFUU0FQUF9VUkwgfSBmcm9tICdAL2xpYi9h
-cHByb3ZlZC1jb3Vyc2UtZGV0YWlscyc7CmltcG9ydCB7IHRyYWNrV2hhdHNB
-cHBFbnF1aXJ5IH0gZnJvbSAnQC9saWIvYW5hbHl0aWNzJzsKaW1wb3J0IHsg
-Zm9ybWF0TG9jYWxEYXRlIH0gZnJvbSAnQC9saWIvZGF0ZS11dGlscyc7Cgpp
-bnRlcmZhY2UgQ291cnNlIHsKICBpZDogc3RyaW5nOwogIHRpdGxlOiBzdHJp
-bmc7CiAgc3RhcnRfZGF0ZTogc3RyaW5nOwogIGVuZF9kYXRlOiBzdHJpbmc7
-CiAgc3RhcnRfdGltZTogc3RyaW5nOwogIGVuZF90aW1lOiBzdHJpbmc7CiAg
-bG9jYXRpb246IHN0cmluZzsKICBjdXJyZW50X3BhcnRpY2lwYW50czogbnVt
-YmVyOwogIG1heF9wYXJ0aWNpcGFudHM6IG51bWJlcjsKICBwcmljZTogc3Ry
-aW5nOwogIGluc3RydWN0b3I6IHN0cmluZzsKICBjYXRlZ29yeTogc3RyaW5n
-OwogIHN0YXR1czogJ2FjdGl2ZScgfCAnY2FuY2VsbGVkJyB8ICdjb21wbGV0
-ZWQnOwp9Cgpjb25zdCBDb3Vyc2VDYWxlbmRhciA9ICh7IGRhdGVFbnF1aXJ5
-VXJsID0gQ09VUlNFX0RBVEVfRU5RVUlSWV9VUkwsIGNvdXJzZU5hbWUgPSAn
-Q291cnNlIGRhdGUgZW5xdWlyeScgfTogeyBkYXRlRW5xdWlyeVVybD86IHN0
-cmluZzsgY291cnNlTmFtZT86IHN0cmluZyB9KSA9PiB7CiAgY29uc3QgW2Nv
-dXJzZXMsIHNldENvdXJzZXNdID0gdXNlU3RhdGU8Q291cnNlW10+KFtdKTsK
-ICBjb25zdCBbbG9hZGluZywgc2V0TG9hZGluZ10gPSB1c2VTdGF0ZSh0cnVl
-KTsKICBjb25zdCBbbG9hZEVycm9yLCBzZXRMb2FkRXJyb3JdID0gdXNlU3Rh
-dGUoZmFsc2UpOwogIGNvbnN0IFtjdXJyZW50RGF0ZSwgc2V0Q3VycmVudERh
-dGVdID0gdXNlU3RhdGUobmV3IERhdGUoKSk7CiAgY29uc3QgW3NlbGVjdGVk
-Q291cnNlLCBzZXRTZWxlY3RlZENvdXJzZV0gPSB1c2VTdGF0ZTxDb3Vyc2Ug
-fCBudWxsPihudWxsKTsKCiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGZldGNo
-Q291cnNlcygpOwogIH0sIFtdKTsKCiAgY29uc3QgZmV0Y2hDb3Vyc2VzID0g
-YXN5bmMgKCkgPT4gewogICAgdHJ5IHsKICAgICAgc2V0TG9hZGluZyh0cnVl
-KTsKICAgICAgc2V0TG9hZEVycm9yKGZhbHNlKTsKICAgICAgY29uc3QgeyBk
-YXRhLCBlcnJvciB9ID0gYXdhaXQgc3VwYWJhc2UKICAgICAgICAuZnJvbSgn
-YWRtaW5fY291cnNlcycpCiAgICAgICAgLnNlbGVjdCgnKicpCiAgICAgICAg
-LmVxKCdzdGF0dXMnLCAnYWN0aXZlJykKICAgICAgICAub3JkZXIoJ3N0YXJ0
-X2RhdGUnLCB7IGFzY2VuZGluZzogdHJ1ZSB9KTsKCiAgICAgIGlmIChlcnJv
-cikgdGhyb3cgZXJyb3I7CiAgICAgIAogICAgICAvLyBUcmFuc2Zvcm0gZGF0
-YSB0byBtYXRjaCB0aGUgZXhwZWN0ZWQgZm9ybWF0CiAgICAgIGNvbnN0IHRy
-YW5zZm9ybWVkQ291cnNlcyA9IChkYXRhIHx8IFtdKS5tYXAoY291cnNlID0+
-ICh7CiAgICAgICAgLi4uY291cnNlLAogICAgICAgIHByaWNlOiBgU0dEICR7
-Y291cnNlLnByaWNlfWAsCiAgICAgIH0pKTsKICAgICAgCiAgICAgIHNldENv
-dXJzZXModHJhbnNmb3JtZWRDb3Vyc2VzKTsKICAgIH0gY2F0Y2ggKGVycm9y
-KSB7CiAgICAgIGNvbnNvbGUuZXJyb3IoJ0Vycm9yIGZldGNoaW5nIGNvdXJz
-ZXM6JywgZXJyb3IpOwogICAgICBzZXRMb2FkRXJyb3IodHJ1ZSk7CiAgICB9
-IGZpbmFsbHkgewogICAgICBzZXRMb2FkaW5nKGZhbHNlKTsKICAgIH0KICB9
-OwoKICBjb25zdCBnZXRDYXRlZ29yeUNvbG9yID0gKGNhdGVnb3J5OiBzdHJp
-bmcpID0+IHsKICAgIHN3aXRjaCAoY2F0ZWdvcnkpIHsKICAgICAgY2FzZSAn
-U1NJIExldmVsIDEnOiByZXR1cm4gJ2JnLWJsdWUtNTAwJzsKICAgICAgY2Fz
-ZSAnU1NJIExldmVsIDInOiByZXR1cm4gJ2JnLWdyZWVuLTUwMCc7CiAgICAg
-IGNhc2UgJ0JhYnkgJiBNZSc6IHJldHVybiAnYmctcGluay01MDAnOwogICAg
-ICBjYXNlICdBZHVsdCBJbnN0cnVjdG9yJzogcmV0dXJuICdiZy1wdXJwbGUt
-NTAwJzsKICAgICAgY2FzZSAnUmVhY3QgUmlnaHQnOiByZXR1cm4gJ2JnLXJl
-ZC01MDAnOwogICAgICBkZWZhdWx0OiByZXR1cm4gJ2JnLWdyYXktNTAwJzsK
-ICAgIH0KICB9OwoKICBjb25zdCBtb250aE5hbWVzID0gWwogICAgIkphbnVh
-cnkiLCAiRmVicnVhcnkiLCAiTWFyY2giLCAiQXByaWwiLCAiTWF5IiwgIkp1
-bmUiLAogICAgIkp1bHkiLCAiQXVndXN0IiwgIlNlcHRlbWJlciIsICJPY3Rv
-YmVyIiwgIk5vdmVtYmVyIiwgIkRlY2VtYmVyIgogIF07CgogIGNvbnN0IGRh
-eXNPZldlZWsgPSBbIlN1biIsICJNb24iLCAiVHVlIiwgIldlZCIsICJUaHUi
-LCAiRnJpIiwgIlNhdCJdOwoKICBjb25zdCBnZXREYXlzSW5Nb250aCA9IChk
-YXRlOiBEYXRlKSA9PiB7CiAgICByZXR1cm4gbmV3IERhdGUoZGF0ZS5nZXRG
-dWxsWWVhcigpLCBkYXRlLmdldE1vbnRoKCkgKyAxLCAwKS5nZXREYXRlKCk7
-CiAgfTsKCiAgY29uc3QgZ2V0Rmlyc3REYXlPZk1vbnRoID0gKGRhdGU6IERh
-dGUpID0+IHsKICAgIHJldHVybiBuZXcgRGF0ZShkYXRlLmdldEZ1bGxZZWFy
-KCksIGRhdGUuZ2V0TW9udGgoKSwgMSkuZ2V0RGF5KCk7CiAgfTsKCiAgY29u
-c3QgaXNEYXRlSW5SYW5nZSA9IChkYXRlOiBzdHJpbmcsIHN0YXJ0RGF0ZTog
-c3RyaW5nLCBlbmREYXRlOiBzdHJpbmcpID0+IHsKICAgIHJldHVybiBkYXRl
-ID49IHN0YXJ0RGF0ZSAmJiBkYXRlIDw9IGVuZERhdGU7CiAgfTsKCiAgY29u
-c3QgZ2V0Q291cnNlc0ZvckRhdGUgPSAoZGF0ZTogc3RyaW5nKSA9PiB7CiAg
-ICByZXR1cm4gY291cnNlcy5maWx0ZXIoY291cnNlID0+IAogICAgICBpc0Rh
-dGVJblJhbmdlKGRhdGUsIGNvdXJzZS5zdGFydF9kYXRlLCBjb3Vyc2UuZW5k
-X2RhdGUpCiAgICApOwogIH07CgogIGNvbnN0IG5hdmlnYXRlTW9udGggPSAo
-ZGlyZWN0aW9uOiAncHJldicgfCAnbmV4dCcpID0+IHsKICAgIGNvbnN0IG9m
-ZnNldCA9IGRpcmVjdGlvbiA9PT0gJ25leHQnID8gMSA6IC0xOwogICAgc2V0
-Q3VycmVudERhdGUocHJldiA9PiBuZXcgRGF0ZShwcmV2LmdldEZ1bGxZZWFy
-KCksIHByZXYuZ2V0TW9udGgoKSArIG9mZnNldCwgMSkpOwogIH07CgogIGNv
-bnN0IHJlbmRlckNhbGVuZGFyRGF5cyA9ICgpID0+IHsKICAgIGNvbnN0IGRh
-eXNJbk1vbnRoID0gZ2V0RGF5c0luTW9udGgoY3VycmVudERhdGUpOwogICAg
-Y29uc3QgZmlyc3REYXkgPSBnZXRGaXJzdERheU9mTW9udGgoY3VycmVudERh
-dGUpOwogICAgY29uc3QgZGF5cyA9IFtdOwoKICAgIC8vIEVtcHR5IGNlbGxz
-IGZvciBkYXlzIGJlZm9yZSB0aGUgZmlyc3QgZGF5IG9mIHRoZSBtb250aAog
-ICAgZm9yIChsZXQgaSA9IDA7IGkgPCBmaXJzdERheTsgaSsrKSB7CiAgICAg
-IGRheXMucHVzaCgKICAgICAgICA8ZGl2IGtleT17YGVtcHR5LSR7aX1gfSBj
-bGFzc05hbWU9ImgtMjQgYm9yZGVyIGJvcmRlci1ncmF5LTIwMCI+PC9kaXY+
-CiAgICAgICk7CiAgICB9CgogICAgLy8gRGF5cyBvZiB0aGUgbW9udGgKICAg
-IGZvciAobGV0IGRheSA9IDE7IGRheSA8PSBkYXlzSW5Nb250aDsgZGF5Kysp
-IHsKICAgICAgY29uc3QgZGF0ZVN0cmluZyA9IGZvcm1hdExvY2FsRGF0ZShu
-ZXcgRGF0ZShjdXJyZW50RGF0ZS5nZXRGdWxsWWVhcigpLCBjdXJyZW50RGF0
-ZS5nZXRNb250aCgpLCBkYXkpKTsKICAgICAgY29uc3QgY291cnNlc0ZvckRh
-eSA9IGdldENvdXJzZXNGb3JEYXRlKGRhdGVTdHJpbmcpOwogICAgICBjb25z
-dCBpc1RvZGF5ID0gZGF0ZVN0cmluZyA9PT0gZm9ybWF0TG9jYWxEYXRlKG5l
-dyBEYXRlKCkpOwoKICAgICAgZGF5cy5wdXNoKAogICAgICAgIDxkaXYgCiAg
-ICAgICAgICBrZXk9e2RheX0gCiAgICAgICAgICBjbGFzc05hbWU9e2BoLTI0
-IGJvcmRlciBib3JkZXItZ3JheS0yMDAgcC0xIG92ZXJmbG93LWhpZGRlbiAk
-e2lzVG9kYXkgPyAnYmctYmx1ZS01MCBib3JkZXItYmx1ZS0zMDAnIDogJ2Jn
-LXdoaXRlJ31gfQogICAgICAgID4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1l
-PXtgdGV4dC1zbSBmb250LW1lZGl1bSBtYi0xICR7aXNUb2RheSA/ICd0ZXh0
-LWJsdWUtNjAwJyA6ICd0ZXh0LWdyYXktOTAwJ31gfT4KICAgICAgICAgICAg
-e2RheX0KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzc05h
-bWU9InNwYWNlLXktMSI+CiAgICAgICAgICAgIHtjb3Vyc2VzRm9yRGF5LnNs
-aWNlKDAsIDIpLm1hcCgoY291cnNlLCBpbmRleCkgPT4gKAogICAgICAgICAg
-ICAgIDxidXR0b24KICAgICAgICAgICAgICAgIHR5cGU9ImJ1dHRvbiIKICAg
-ICAgICAgICAgICAgIGtleT17YCR7Y291cnNlLmlkfS0ke2luZGV4fWB9CiAg
-ICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiBzZXRTZWxlY3RlZENvdXJz
-ZShjb3Vyc2UpfQogICAgICAgICAgICAgICAgY2xhc3NOYW1lPXtgJHtnZXRD
-YXRlZ29yeUNvbG9yKGNvdXJzZS5jYXRlZ29yeSl9IHctZnVsbCByb3VuZGVk
-IHAtMSB0ZXh0LWxlZnQgdGV4dC14cyB0ZXh0LXdoaXRlIHRyYW5zaXRpb24t
-b3BhY2l0eSBob3ZlcjpvcGFjaXR5LTgwYH0KICAgICAgICAgICAgICAgIGFy
-aWEtbGFiZWw9e2BWaWV3ICR7Y291cnNlLnRpdGxlfSBkZXRhaWxzJHtjb3Vy
-c2Uuc3RhcnRfdGltZSA/IGAsIHN0YXJ0cyAke2NvdXJzZS5zdGFydF90aW1l
-fWAgOiAnJ31gfQogICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgIDxk
-aXYgY2xhc3NOYW1lPSJ0cnVuY2F0ZSBmb250LW1lZGl1bSI+e2NvdXJzZS50
-aXRsZX08L2Rpdj4KICAgICAgICAgICAgICAgIHtjb3Vyc2Uuc3RhcnRfZGF0
-ZSA9PT0gZGF0ZVN0cmluZyAmJiAoCiAgICAgICAgICAgICAgICAgIDxkaXYg
-Y2xhc3NOYW1lPSJ0ZXh0LXhzIG9wYWNpdHktOTAiPntjb3Vyc2Uuc3RhcnRf
-dGltZX08L2Rpdj4KICAgICAgICAgICAgICAgICl9CiAgICAgICAgICAgICAg
-PC9idXR0b24+CiAgICAgICAgICAgICkpfQogICAgICAgICAgICB7Y291cnNl
-c0ZvckRheS5sZW5ndGggPiAyICYmICgKICAgICAgICAgICAgICA8ZGl2IGNs
-YXNzTmFtZT0idGV4dC14cyB0ZXh0LWdyYXktNTAwIGZvbnQtbWVkaXVtIj4K
-ICAgICAgICAgICAgICAgICt7Y291cnNlc0ZvckRheS5sZW5ndGggLSAyfSBt
-b3JlCiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICl9CiAgICAg
-ICAgICA8L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgICAgKTsKICAgIH0KCiAg
-ICByZXR1cm4gZGF5czsKICB9OwoKICBjb25zdCBmb3JtYXREYXRlUmFuZ2Ug
-PSAoc3RhcnREYXRlOiBzdHJpbmcsIGVuZERhdGU6IHN0cmluZykgPT4gewog
-ICAgY29uc3Qgc3RhcnQgPSBuZXcgRGF0ZShzdGFydERhdGUpOwogICAgY29u
-c3QgZW5kID0gbmV3IERhdGUoZW5kRGF0ZSk7CiAgICAKICAgIGlmIChzdGFy
-dERhdGUgPT09IGVuZERhdGUpIHsKICAgICAgcmV0dXJuIHN0YXJ0LnRvTG9j
-YWxlRGF0ZVN0cmluZygnZW4tVVMnLCB7CiAgICAgICAgdGltZVpvbmU6ICdB
-c2lhL1NpbmdhcG9yZScsCiAgICAgICAgd2Vla2RheTogJ2xvbmcnLAogICAg
-ICAgIHllYXI6ICdudW1lcmljJywKICAgICAgICBtb250aDogJ2xvbmcnLAog
-ICAgICAgIGRheTogJ251bWVyaWMnCiAgICAgIH0pOwogICAgfQogICAgCiAg
-ICByZXR1cm4gYCR7c3RhcnQudG9Mb2NhbGVEYXRlU3RyaW5nKCdlbi1VUycs
-IHsKICAgICAgdGltZVpvbmU6ICdBc2lhL1NpbmdhcG9yZScsCiAgICAgIHdl
-ZWtkYXk6ICdzaG9ydCcsCiAgICAgIG1vbnRoOiAnc2hvcnQnLAogICAgICBk
-YXk6ICdudW1lcmljJwogICAgfSl9IC0gJHtlbmQudG9Mb2NhbGVEYXRlU3Ry
-aW5nKCdlbi1VUycsIHsKICAgICAgdGltZVpvbmU6ICdBc2lhL1NpbmdhcG9y
-ZScsCiAgICAgIHdlZWtkYXk6ICdzaG9ydCcsCiAgICAgIG1vbnRoOiAnc2hv
-cnQnLAogICAgICBkYXk6ICdudW1lcmljJywKICAgICAgeWVhcjogJ251bWVy
-aWMnCiAgICB9KX1gOwogIH07CgogIGNvbnN0IHNlc3Npb25FbnF1aXJ5VXJs
-ID0gKGNvdXJzZTogQ291cnNlKSA9PiB7CiAgICBjb25zdCBkYXRlcyA9IGZv
-cm1hdERhdGVSYW5nZShjb3Vyc2Uuc3RhcnRfZGF0ZSwgY291cnNlLmVuZF9k
-YXRlKTsKICAgIGNvbnN0IHRpbWUgPSBjb3Vyc2Uuc3RhcnRfdGltZS5zbGlj
-ZSgwLCA1KTsKICAgIGNvbnN0IG1lc3NhZ2UgPSBgSGkgUGVuZ3VpbiBBY2Fk
-ZW15LCBJ4oCZbSBpbnRlcmVzdGVkIGluICR7Y291cnNlLnRpdGxlfSAoJHtk
-YXRlc30sICR7dGltZX0gU2luZ2Fwb3JlIHRpbWUpLiBDb3VsZCB5b3UgY29u
-ZmlybSBhdmFpbGFiaWxpdHk/YDsKICAgIHJldHVybiBgJHtXSEFUU0FQUF9V
-Ukx9P3RleHQ9JHtlbmNvZGVVUklDb21wb25lbnQobWVzc2FnZSl9YDsKICB9
-OwoKICBjb25zdCBnZXRTdGF0dXNDb2xvciA9IChhdmFpbGFibGU6IG51bWJl
-ciwgdG90YWw6IG51bWJlcikgPT4gewogICAgY29uc3QgcGVyY2VudGFnZSA9
-IGF2YWlsYWJsZSAvIHRvdGFsOwogICAgaWYgKHBlcmNlbnRhZ2UgPiAwLjUp
-IHJldHVybiAndGV4dC1ncmVlbi02MDAgYmctZ3JlZW4tMTAwJzsKICAgIGlm
-IChwZXJjZW50YWdlID4gMC4yKSByZXR1cm4gJ3RleHQteWVsbG93LTYwMCBi
-Zy15ZWxsb3ctMTAwJzsKICAgIHJldHVybiAndGV4dC1yZWQtNjAwIGJnLXJl
-ZC0xMDAnOwogIH07CgogIGlmIChsb2FkaW5nKSB7CiAgICByZXR1cm4gKAog
-ICAgICA8c2VjdGlvbiBpZD0iY2FsZW5kYXIiIGNsYXNzTmFtZT0ic2Nyb2xs
-LW10LTIwIGJnLXdoaXRlIHB5LTE2IHNtOnB5LTI0IGxnOnB5LTI4Ij4KICAg
-ICAgICA8ZGl2IGNsYXNzTmFtZT0ibXgtYXV0byBtYXgtdy01eGwgcHgtNSBz
-bTpweC04Ij4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJyb3VuZGVkLVsy
-cmVtXSBib3JkZXIgYm9yZGVyLXNsYXRlLTIwMCBiZy1bI2Y3ZjhmNl0gcHgt
-NyBweS0xMiB0ZXh0LWNlbnRlciBzbTpweC0xNCI+CiAgICAgICAgICAgIDxk
-aXYgY2xhc3NOYW1lPSJteC1hdXRvIGZsZXggaC0xNCB3LTE0IGl0ZW1zLWNl
-bnRlciBqdXN0aWZ5LWNlbnRlciByb3VuZGVkLTJ4bCBiZy13aGl0ZSB0ZXh0
-LXRlYWwtNzAwIHNoYWRvdy1zbSI+PENhbGVuZGFyIGNsYXNzTmFtZT0iaC03
-IHctNyIgLz48L2Rpdj4KICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJtdC02
-IHRleHQtc20gZm9udC1ib2xkIHVwcGVyY2FzZSB0cmFja2luZy1bMC4yMmVt
-XSB0ZXh0LXRlYWwtODAwIj5Db25maXJtZWQgc2Vzc2lvbnM8L3A+CiAgICAg
-ICAgICAgIDxoMiBjbGFzc05hbWU9Im10LTQgdGV4dC0zeGwgZm9udC1zZW1p
-Ym9sZCB0cmFja2luZy1bLTAuMDRlbV0gdGV4dC1bIzBiMjQzOF0gc206dGV4
-dC01eGwiPkNoZWNrIHRoZSBjYWxlbmRhciBvciBhc2sgYWJvdXQgYSBzdWl0
-YWJsZSBkYXRlLjwvaDI+CiAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0ibXgt
-YXV0byBtdC01IG1heC13LTN4bCB0ZXh0LWxnIGxlYWRpbmctOCB0ZXh0LXNs
-YXRlLTYwMCI+VHJhaW5pbmcgcnVucyBkYWlseSwgaW5jbHVkaW5nIHdlZWtl
-bmRzLiBTZW5kIHVzIHlvdXIgcHJlZmVycmVkIGNvdXJzZSBhbmQgZGF0ZSB0
-byBjaGVjayBhdmFpbGFiaWxpdHkuPC9wPgogICAgICAgICAgICA8ZGl2IGNs
-YXNzTmFtZT0ibXQtNyBmbGV4IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRl
-ciBnYXAtMyB0ZXh0LXNtIHRleHQtc2xhdGUtNTAwIiBhcmlhLWxpdmU9InBv
-bGl0ZSI+CiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImgtNSB3LTUg
-YW5pbWF0ZS1zcGluIHJvdW5kZWQtZnVsbCBib3JkZXItMiBib3JkZXItc2xh
-dGUtMjAwIGJvcmRlci1iLXRlYWwtNzAwIiAvPgogICAgICAgICAgICAgIExv
-YWRpbmcgY29uZmlybWVkIGRhdGVz4oCmCiAgICAgICAgICAgIDwvZGl2Pgog
-ICAgICAgICAgICA8YSBocmVmPXtkYXRlRW5xdWlyeVVybH0gdGFyZ2V0PSJf
-YmxhbmsiIHJlbD0ibm9vcGVuZXIgbm9yZWZlcnJlciIgb25DbGljaz17KCkg
-PT4gdHJhY2tXaGF0c0FwcEVucXVpcnkoeyBzb3VyY2U6ICdjYWxlbmRhcl9s
-b2FkaW5nX3N0YXRlJywgY291cnNlTmFtZSB9KX0gY2xhc3NOYW1lPSJtdC03
-IGlubGluZS1mbGV4IHctZnVsbCBqdXN0aWZ5LWNlbnRlciByb3VuZGVkLWZ1
-bGwgYmctWyMwYjI0MzhdIHB4LTcgcHktNCBmb250LWJvbGQgdGV4dC13aGl0
-ZSB0cmFuc2l0aW9uIGhvdmVyOmJnLXRlYWwtODAwIHNtOnctYXV0byI+QXNr
-IGFib3V0IGRhdGVzIG9uIFdoYXRzQXBwPC9hPgogICAgICAgICAgPC9kaXY+
-CiAgICAgICAgPC9kaXY+CiAgICAgIDwvc2VjdGlvbj4KICAgICk7CiAgfQoK
-ICBpZiAobG9hZEVycm9yKSB7CiAgICByZXR1cm4gKAogICAgICA8c2VjdGlv
-biBpZD0iY2FsZW5kYXIiIGNsYXNzTmFtZT0ic2Nyb2xsLW10LTIwIGJnLXdo
-aXRlIHB5LTE2IHNtOnB5LTI0IGxnOnB5LTI4Ij4KICAgICAgICA8ZGl2IGNs
-YXNzTmFtZT0ibXgtYXV0byBtYXgtdy01eGwgcHgtNSBzbTpweC04Ij4KICAg
-ICAgICAgIDxkaXYgY2xhc3NOYW1lPSJyb3VuZGVkLVsycmVtXSBib3JkZXIg
-Ym9yZGVyLWFtYmVyLTIwMCBiZy1hbWJlci01MCBweC03IHB5LTEyIHRleHQt
-Y2VudGVyIHNtOnB4LTE0Ij4KICAgICAgICAgICAgPENhbGVuZGFyIGNsYXNz
-TmFtZT0ibXgtYXV0byBoLTEyIHctMTIgdGV4dC1hbWJlci03MDAiIC8+CiAg
-ICAgICAgICAgIDxoMiBjbGFzc05hbWU9Im10LTUgdGV4dC0zeGwgZm9udC1z
-ZW1pYm9sZCB0cmFja2luZy10aWdodCB0ZXh0LVsjMGIyNDM4XSI+UmVxdWVz
-dCB5b3VyIHByZWZlcnJlZCB0cmFpbmluZyBkYXRlPC9oMj4KICAgICAgICAg
-ICAgPHAgY2xhc3NOYW1lPSJteC1hdXRvIG10LTQgbWF4LXctMnhsIGxlYWRp
-bmctNyB0ZXh0LXNsYXRlLTYwMCI+VGhlIGxpdmUgY2FsZW5kYXIgaXMgdGVt
-cG9yYXJpbHkgdW5hdmFpbGFibGUuIFRyYWluaW5nIHJ1bnMgZGFpbHksIGlu
-Y2x1ZGluZyB3ZWVrZW5kcy4gU2VuZCB1cyB5b3VyIHByZWZlcnJlZCBkYXRl
-cyBzbyB3ZSBjYW4gY29uZmlybSB0aGUgc2Vzc2lvbiB0aW1lIGFuZCBwbGFj
-ZS48L3A+CiAgICAgICAgICAgIDxhIGhyZWY9e2RhdGVFbnF1aXJ5VXJsfSB0
-YXJnZXQ9Il9ibGFuayIgcmVsPSJub29wZW5lciBub3JlZmVycmVyIiBvbkNs
-aWNrPXsoKSA9PiB0cmFja1doYXRzQXBwRW5xdWlyeSh7IHNvdXJjZTogJ2Nh
-bGVuZGFyX2Vycm9yX3N0YXRlJywgY291cnNlTmFtZSB9KX0gY2xhc3NOYW1l
-PSJtdC03IGlubGluZS1mbGV4IHJvdW5kZWQtZnVsbCBiZy1bIzBiMjQzOF0g
-cHgtNyBweS00IGZvbnQtYm9sZCB0ZXh0LXdoaXRlIGhvdmVyOmJnLXRlYWwt
-ODAwIj5DaGVjayBkYXRlcyBvbiBXaGF0c0FwcDwvYT4KICAgICAgICAgIDwv
-ZGl2PgogICAgICAgIDwvZGl2PgogICAgICA8L3NlY3Rpb24+CiAgICApCiAg
-fQoKICBpZiAoY291cnNlcy5sZW5ndGggPT09IDApIHsKICAgIHJldHVybiAo
-CiAgICAgIDxzZWN0aW9uIGlkPSJjYWxlbmRhciIgY2xhc3NOYW1lPSJzY3Jv
-bGwtbXQtMjAgYmctd2hpdGUgcHktMTYgc206cHktMjQgbGc6cHktMjgiPgog
-ICAgICAgIDxkaXYgY2xhc3NOYW1lPSJteC1hdXRvIG1heC13LTV4bCBweC01
-IHNtOnB4LTgiPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9InJlbGF0aXZl
-IG92ZXJmbG93LWhpZGRlbiByb3VuZGVkLVsycmVtXSBiZy1bI2RmZjVmMV0g
-cHgtNyBweS0xNCB0ZXh0LWNlbnRlciBzbTpweC0xNCBzbTpweS0xNiI+CiAg
-ICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJhYnNvbHV0ZSAtcmlnaHQtMTYg
-LXRvcC0yMCBoLTU2IHctNTYgcm91bmRlZC1mdWxsIGJnLWN5YW4tMzAwLzIw
-IGJsdXItM3hsIiAvPgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0icmVs
-YXRpdmUiPgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJteC1hdXRv
-IG1iLTYgZmxleCBoLTE0IHctMTQgaXRlbXMtY2VudGVyIGp1c3RpZnktY2Vu
-dGVyIHJvdW5kZWQtMnhsIGJnLXdoaXRlIHRleHQtdGVhbC03MDAgc2hhZG93
-LXNtIj48Q2FsZW5kYXIgY2xhc3NOYW1lPSJoLTcgdy03IiAvPjwvZGl2Pgog
-ICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC1zbSBmb250LWJvbGQg
-dXBwZXJjYXNlIHRyYWNraW5nLVswLjIyZW1dIHRleHQtdGVhbC04MDAiPlBs
-YW4geW91ciB0cmFpbmluZzwvcD4KICAgICAgICAgICAgICA8aDIgY2xhc3NO
-YW1lPSJtdC00IHRleHQtM3hsIGZvbnQtc2VtaWJvbGQgdHJhY2tpbmctWy0w
-LjA0ZW1dIHRleHQtWyMwYjI0MzhdIHNtOnRleHQtNXhsIj5Db3Vyc2VzIHJ1
-biBldmVyeSBkYXkuPC9oMj4KICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9
-Im14LWF1dG8gbXQtNSBtYXgtdy0zeGwgdGV4dC1sZyBsZWFkaW5nLTggdGV4
-dC1zbGF0ZS02MDAiPllvdSBjYW4gcmVxdWVzdCBhIHdlZWtkYXkgb3Igd2Vl
-a2VuZC4gTWVzc2FnZSB1cyB3aXRoIHlvdXIgcHJlZmVycmVkIGNvdXJzZSBh
-bmQgZGF0ZSBzbyB3ZSBjYW4gY29uZmlybSBhIHBsYWNlLjwvcD4KICAgICAg
-ICAgICAgICA8YSBocmVmPXtkYXRlRW5xdWlyeVVybH0gdGFyZ2V0PSJfYmxh
-bmsiIHJlbD0ibm9vcGVuZXIgbm9yZWZlcnJlciIgb25DbGljaz17KCkgPT4g
-dHJhY2tXaGF0c0FwcEVucXVpcnkoeyBzb3VyY2U6ICdjYWxlbmRhcl9lbXB0
-eV9zdGF0ZScsIGNvdXJzZU5hbWUgfSl9IGNsYXNzTmFtZT0ibXQtOCBpbmxp
-bmUtZmxleCB3LWZ1bGwganVzdGlmeS1jZW50ZXIgcm91bmRlZC1mdWxsIGJn
-LVsjMGIyNDM4XSBweC03IHB5LTQgZm9udC1ib2xkIHRleHQtd2hpdGUgdHJh
-bnNpdGlvbiBob3ZlcjpiZy10ZWFsLTgwMCBzbTp3LWF1dG8iPkNoZWNrIGRh
-dGVzIG9uIFdoYXRzQXBwPC9hPgogICAgICAgICAgICA8L2Rpdj4KICAgICAg
-ICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICA8L3NlY3Rpb24+CiAg
-ICApOwogIH0KCiAgcmV0dXJuICgKICAgIDxzZWN0aW9uIGlkPSJjYWxlbmRh
-ciIgY2xhc3NOYW1lPSJzY3JvbGwtbXQtMjAgYmctd2hpdGUgcHktMTYgc206
-cHktMjQgbGc6cHktMjgiPgogICAgICA8ZGl2IGNsYXNzTmFtZT0ibWF4LXct
-N3hsIG14LWF1dG8gcHgtNCBzbTpweC02IGxnOnB4LTgiPgogICAgICAgIDxk
-aXYgY2xhc3NOYW1lPSJ0ZXh0LWNlbnRlciBtYi0xNiI+CiAgICAgICAgICA8
-Q2FsZW5kYXIgY2xhc3NOYW1lPSJoLTEyIHctMTIgdGV4dC1ibHVlLTYwMCBt
-eC1hdXRvIG1iLTQiIC8+CiAgICAgICAgICA8aDIgY2xhc3NOYW1lPSJtYi00
-IHRleHQtM3hsIGZvbnQtYm9sZCB0ZXh0LWdyYXktOTAwIHNtOnRleHQtNHhs
-Ij4KICAgICAgICAgICAgQ291cnNlIDxzcGFuIGNsYXNzTmFtZT0idGV4dC1i
-bHVlLTYwMCI+Q2FsZW5kYXI8L3NwYW4+CiAgICAgICAgICA8L2gyPgogICAg
-ICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXhsIHRleHQtZ3JheS02MDAgbWF4
-LXctM3hsIG14LWF1dG8iPgogICAgICAgICAgICBUcmFpbmluZyBydW5zIGRh
-aWx5LiBTZWxlY3QgYSBsaXN0ZWQgc2Vzc2lvbiB0byBzZWUgaXRzIGRldGFp
-bHMsIG9yIGNvbnRhY3QgdXMgYWJvdXQgeW91ciBwcmVmZXJyZWQgY291cnNl
-IGFuZCBkYXRlLgogICAgICAgICAgPC9wPgogICAgICAgIDwvZGl2PgoKICAg
-ICAgICA8ZGl2IGNsYXNzTmFtZT0iZ3JpZCBnYXAtNCBtZDpoaWRkZW4iIGFy
-aWEtbGFiZWw9IlVwY29taW5nIGNvdXJzZSBhZ2VuZGEiPgogICAgICAgICAg
-e2NvdXJzZXMubWFwKChjb3Vyc2UpID0+ICgKICAgICAgICAgICAgPGJ1dHRv
-bgogICAgICAgICAgICAgIHR5cGU9ImJ1dHRvbiIKICAgICAgICAgICAgICBr
-ZXk9e2NvdXJzZS5pZH0KICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiBz
-ZXRTZWxlY3RlZENvdXJzZShjb3Vyc2UpfQogICAgICAgICAgICAgIGNsYXNz
-TmFtZT0icm91bmRlZC0yeGwgYm9yZGVyIGJvcmRlci1zbGF0ZS0yMDAgYmct
-WyNmN2Y4ZjZdIHAtNSB0ZXh0LWxlZnQgc2hhZG93LXNtIHRyYW5zaXRpb24g
-aG92ZXI6Ym9yZGVyLXRlYWwtMzAwIGhvdmVyOmJnLXdoaXRlIgogICAgICAg
-ICAgICA+CiAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJmbGV4IGl0
-ZW1zLXN0YXJ0IGp1c3RpZnktYmV0d2VlbiBnYXAtNCI+CiAgICAgICAgICAg
-ICAgICA8c3Bhbj4KICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1l
-PSJ0ZXh0LXhzIGZvbnQtYm9sZCB1cHBlcmNhc2UgdHJhY2tpbmctWzAuMTZl
-bV0gdGV4dC10ZWFsLTcwMCI+e2NvdXJzZS5jYXRlZ29yeX08L3NwYW4+CiAg
-ICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0ibXQtMiBibG9jayB0
-ZXh0LXhsIGZvbnQtYm9sZCB0ZXh0LVsjMGIyNDM4XSI+e2NvdXJzZS50aXRs
-ZX08L3NwYW4+CiAgICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAg
-ICAgICA8c3BhbiBjbGFzc05hbWU9IndoaXRlc3BhY2Utbm93cmFwIHJvdW5k
-ZWQtZnVsbCBiZy13aGl0ZSBweC0zIHB5LTIgdGV4dC14cyBmb250LWJvbGQg
-dGV4dC10ZWFsLTgwMCBzaGFkb3ctc20iPntjb3Vyc2UucHJpY2V9PC9zcGFu
-PgogICAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgICAgICA8c3BhbiBj
-bGFzc05hbWU9Im10LTUgZ3JpZCBnYXAtMyB0ZXh0LXNtIHRleHQtc2xhdGUt
-NjAwIj4KICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0iZmxleCBp
-dGVtcy1zdGFydCBnYXAtMyI+PENhbGVuZGFyIGNsYXNzTmFtZT0ibXQtMC41
-IGgtNCB3LTQgZmxleC1ub25lIHRleHQtdGVhbC03MDAiIC8+e2Zvcm1hdERh
-dGVSYW5nZShjb3Vyc2Uuc3RhcnRfZGF0ZSwgY291cnNlLmVuZF9kYXRlKX08
-L3NwYW4+CiAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9ImZsZXgg
-aXRlbXMtc3RhcnQgZ2FwLTMiPjxDbG9jayBjbGFzc05hbWU9Im10LTAuNSBo
-LTQgdy00IGZsZXgtbm9uZSB0ZXh0LXRlYWwtNzAwIiAvPntjb3Vyc2Uuc3Rh
-cnRfdGltZS5zbGljZSgwLCA1KX0g4oCTIHtjb3Vyc2UuZW5kX3RpbWUuc2xp
-Y2UoMCwgNSl9IFNpbmdhcG9yZSB0aW1lPC9zcGFuPgogICAgICAgICAgICAg
-ICAgPHNwYW4gY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLXN0YXJ0IGdhcC0zIj48
-TWFwUGluIGNsYXNzTmFtZT0ibXQtMC41IGgtNCB3LTQgZmxleC1ub25lIHRl
-eHQtdGVhbC03MDAiIC8+e2NvdXJzZS5sb2NhdGlvbn08L3NwYW4+CiAgICAg
-ICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFt
-ZT0ibXQtNSBpbmxpbmUtZmxleCBmb250LWJvbGQgdGV4dC10ZWFsLTgwMCI+
-VmlldyBhdmFpbGFiaWxpdHkg4oaSPC9zcGFuPgogICAgICAgICAgICA8L2J1
-dHRvbj4KICAgICAgICAgICkpfQogICAgICAgIDwvZGl2PgoKICAgICAgICA8
-ZGl2IGNsYXNzTmFtZT0iaGlkZGVuIG92ZXJmbG93LXgtYXV0byByb3VuZGVk
-LTJ4bCBiZy13aGl0ZSBzaGFkb3ctbGcgbWQ6YmxvY2siPgogICAgICAgICAg
-PGRpdiBjbGFzc05hbWU9Im1pbi13LVs3NjBweF0iPgogICAgICAgICAgey8q
-IENhbGVuZGFyIEhlYWRlciAqL30KICAgICAgICAgIDxkaXYgY2xhc3NOYW1l
-PSJiZy1ibHVlLTYwMCB0ZXh0LXdoaXRlIHAtNiI+CiAgICAgICAgICAgIDxk
-aXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWJldHdl
-ZW4iPgogICAgICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgICAgIG9u
-Q2xpY2s9eygpID0+IG5hdmlnYXRlTW9udGgoJ3ByZXYnKX0KICAgICAgICAg
-ICAgICAgIGNsYXNzTmFtZT0icC0yIGhvdmVyOmJnLWJsdWUtNzAwIHJvdW5k
-ZWQtbGcgdHJhbnNpdGlvbi1jb2xvcnMiCiAgICAgICAgICAgICAgICBhcmlh
-LWxhYmVsPSJQcmV2aW91cyBtb250aCIKICAgICAgICAgICAgICA+CiAgICAg
-ICAgICAgICAgICA8Q2hldnJvbkxlZnQgY2xhc3NOYW1lPSJoLTUgdy01IiAv
-PgogICAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgICAgIAogICAg
-ICAgICAgICAgIDxoMyBjbGFzc05hbWU9InRleHQtMnhsIGZvbnQtYm9sZCI+
-CiAgICAgICAgICAgICAgICB7bW9udGhOYW1lc1tjdXJyZW50RGF0ZS5nZXRN
-b250aCgpXX0ge2N1cnJlbnREYXRlLmdldEZ1bGxZZWFyKCl9CiAgICAgICAg
-ICAgICAgPC9oMz4KICAgICAgICAgICAgICAKICAgICAgICAgICAgICA8YnV0
-dG9uCiAgICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiBuYXZpZ2F0ZU1v
-bnRoKCduZXh0Jyl9CiAgICAgICAgICAgICAgICBjbGFzc05hbWU9InAtMiBo
-b3ZlcjpiZy1ibHVlLTcwMCByb3VuZGVkLWxnIHRyYW5zaXRpb24tY29sb3Jz
-IgogICAgICAgICAgICAgICAgYXJpYS1sYWJlbD0iTmV4dCBtb250aCIKICAg
-ICAgICAgICAgICA+CiAgICAgICAgICAgICAgICA8Q2hldnJvblJpZ2h0IGNs
-YXNzTmFtZT0iaC01IHctNSIgLz4KICAgICAgICAgICAgICA8L2J1dHRvbj4K
-ICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8L2Rpdj4KCiAgICAgICAg
-ICB7LyogRGF5cyBvZiBXZWVrIEhlYWRlciAqL30KICAgICAgICAgIDxkaXYg
-Y2xhc3NOYW1lPSJncmlkIGdyaWQtY29scy03IGJnLWdyYXktMTAwIj4KICAg
-ICAgICAgICAge2RheXNPZldlZWsubWFwKGRheSA9PiAoCiAgICAgICAgICAg
-ICAgPGRpdiBrZXk9e2RheX0gY2xhc3NOYW1lPSJwLTQgdGV4dC1jZW50ZXIg
-Zm9udC1zZW1pYm9sZCB0ZXh0LWdyYXktNzAwIGJvcmRlci1yIGJvcmRlci1n
-cmF5LTIwMCBsYXN0OmJvcmRlci1yLTAiPgogICAgICAgICAgICAgICAge2Rh
-eX0KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgKSl9CiAgICAg
-ICAgICA8L2Rpdj4KCiAgICAgICAgICB7LyogQ2FsZW5kYXIgR3JpZCAqL30K
-ICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJncmlkIGdyaWQtY29scy03Ij4K
-ICAgICAgICAgICAge3JlbmRlckNhbGVuZGFyRGF5cygpfQogICAgICAgICAg
-PC9kaXY+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2Rpdj4KCiAgICAg
-ICAgey8qIExlZ2VuZCAqL30KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibXQt
-OCBoaWRkZW4gcm91bmRlZC14bCBiZy13aGl0ZSBwLTYgc2hhZG93LWxnIG1k
-OmJsb2NrIj4KICAgICAgICAgIDxoNCBjbGFzc05hbWU9InRleHQtbGcgZm9u
-dC1ib2xkIHRleHQtZ3JheS05MDAgbWItNCI+Q291cnNlIExlZ2VuZDwvaDQ+
-CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZ3JpZCBncmlkLWNvbHMtMiBt
-ZDpncmlkLWNvbHMtMyBsZzpncmlkLWNvbHMtNSBnYXAtNCI+CiAgICAgICAg
-ICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMiI+
-CiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InctNCBoLTQgYmctYmx1
-ZS01MDAgcm91bmRlZCI+PC9kaXY+CiAgICAgICAgICAgICAgPHNwYW4gY2xh
-c3NOYW1lPSJ0ZXh0LXNtIHRleHQtZ3JheS03MDAiPlNTSSBMZXZlbCAxPC9z
-cGFuPgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPGRpdiBjbGFz
-c05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGdhcC0yIj4KICAgICAgICAgICAg
-ICA8ZGl2IGNsYXNzTmFtZT0idy00IGgtNCBiZy1ncmVlbi01MDAgcm91bmRl
-ZCI+PC9kaXY+CiAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJ0ZXh0
-LXNtIHRleHQtZ3JheS03MDAiPlNTSSBMZXZlbCAyPC9zcGFuPgogICAgICAg
-ICAgICA8L2Rpdj4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXgg
-aXRlbXMtY2VudGVyIGdhcC0yIj4KICAgICAgICAgICAgICA8ZGl2IGNsYXNz
-TmFtZT0idy00IGgtNCBiZy1waW5rLTUwMCByb3VuZGVkIj48L2Rpdj4KICAg
-ICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InRleHQtc20gdGV4dC1ncmF5
-LTcwMCI+QmFieSAmIE1lPC9zcGFuPgogICAgICAgICAgICA8L2Rpdj4KICAg
-ICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGdh
-cC0yIj4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0idy00IGgtNCBi
-Zy1wdXJwbGUtNTAwIHJvdW5kZWQiPjwvZGl2PgogICAgICAgICAgICAgIDxz
-cGFuIGNsYXNzTmFtZT0idGV4dC1zbSB0ZXh0LWdyYXktNzAwIj5BZHVsdCBJ
-bnN0cnVjdG9yPC9zcGFuPgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAg
-ICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGdhcC0yIj4K
-ICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0idy00IGgtNCBiZy1yZWQt
-NTAwIHJvdW5kZWQiPjwvZGl2PgogICAgICAgICAgICAgIDxzcGFuIGNsYXNz
-TmFtZT0idGV4dC1zbSB0ZXh0LWdyYXktNzAwIj5SZWFjdCBSaWdodDwvc3Bh
-bj4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8L2Rpdj4KICAgICAg
-ICA8L2Rpdj4KCiAgICAgIDwvZGl2PgoKICAgICAgey8qIENvdXJzZSBEZXRh
-aWwgTW9kYWwgKi99CiAgICAgIHtzZWxlY3RlZENvdXJzZSAmJiAoCiAgICAg
-ICAgPGRpdiBjbGFzc05hbWU9ImZpeGVkIGluc2V0LTAgei01MCBmbGV4IGl0
-ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciBiZy1ibGFjayBiZy1vcGFjaXR5
-LTUwIHAtNCIgcm9sZT0icHJlc2VudGF0aW9uIiBvbktleURvd249eyhldmVu
-dCkgPT4geyBpZiAoZXZlbnQua2V5ID09PSAnRXNjYXBlJykgc2V0U2VsZWN0
-ZWRDb3Vyc2UobnVsbCkgfX0+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0i
-bWF4LWgtWzkwdmhdIHctZnVsbCBtYXgtdy1sZyBvdmVyZmxvdy15LWF1dG8g
-cm91bmRlZC0yeGwgYmctd2hpdGUgcC04IiByb2xlPSJkaWFsb2ciIGFyaWEt
-bW9kYWw9InRydWUiIGFyaWEtbGFiZWxsZWRieT0iY291cnNlLWRpYWxvZy10
-aXRsZSI+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGp1c3Rp
-ZnktYmV0d2VlbiBpdGVtcy1zdGFydCBtYi02Ij4KICAgICAgICAgICAgICA8
-ZGl2PgogICAgICAgICAgICAgICAgPGgzIGlkPSJjb3Vyc2UtZGlhbG9nLXRp
-dGxlIiBjbGFzc05hbWU9InRleHQtMnhsIGZvbnQtYm9sZCB0ZXh0LWdyYXkt
-OTAwIG1iLTIiPntzZWxlY3RlZENvdXJzZS50aXRsZX08L2gzPgogICAgICAg
-ICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGdh
-cC0yIHRleHQtYmx1ZS02MDAgZm9udC1zZW1pYm9sZCI+CiAgICAgICAgICAg
-ICAgICAgIDxBd2FyZCBjbGFzc05hbWU9ImgtNSB3LTUiIC8+CiAgICAgICAg
-ICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0idGV4dC0yeGwiPntzZWxlY3Rl
-ZENvdXJzZS5wcmljZX08L3NwYW4+CiAgICAgICAgICAgICAgICA8L2Rpdj4K
-ICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICA8ZGl2IGNsYXNz
-TmFtZT17YHB4LTMgcHktMSByb3VuZGVkLWZ1bGwgdGV4dC1zbSBmb250LXNl
-bWlib2xkICR7Z2V0U3RhdHVzQ29sb3Ioc2VsZWN0ZWRDb3Vyc2UubWF4X3Bh
-cnRpY2lwYW50cyAtIHNlbGVjdGVkQ291cnNlLmN1cnJlbnRfcGFydGljaXBh
-bnRzLCBzZWxlY3RlZENvdXJzZS5tYXhfcGFydGljaXBhbnRzKX1gfT4KICAg
-ICAgICAgICAgICAgIHtNYXRoLm1heCgwLCBzZWxlY3RlZENvdXJzZS5tYXhf
-cGFydGljaXBhbnRzIC0gc2VsZWN0ZWRDb3Vyc2UuY3VycmVudF9wYXJ0aWNp
-cGFudHMpfSBzcG90cyBsZWZ0CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAg
-ICAgICAgIDwvZGl2PgoKICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InNw
-YWNlLXktNCBtYi04Ij4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0i
-ZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTMgdGV4dC1ncmF5LTYwMCI+CiAgICAg
-ICAgICAgICAgICA8Q2FsZW5kYXIgY2xhc3NOYW1lPSJoLTUgdy01IHRleHQt
-Ymx1ZS02MDAiIC8+CiAgICAgICAgICAgICAgICA8c3Bhbj57Zm9ybWF0RGF0
-ZVJhbmdlKHNlbGVjdGVkQ291cnNlLnN0YXJ0X2RhdGUsIHNlbGVjdGVkQ291
-cnNlLmVuZF9kYXRlKX08L3NwYW4+CiAgICAgICAgICAgICAgPC9kaXY+CiAg
-ICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVy
-IGdhcC0zIHRleHQtZ3JheS02MDAiPgogICAgICAgICAgICAgICAgPENsb2Nr
-IGNsYXNzTmFtZT0iaC01IHctNSB0ZXh0LWJsdWUtNjAwIiAvPgogICAgICAg
-ICAgICAgICAgPHNwYW4+e3NlbGVjdGVkQ291cnNlLnN0YXJ0X3RpbWUuc2xp
-Y2UoMCwgNSl9IOKAkyB7c2VsZWN0ZWRDb3Vyc2UuZW5kX3RpbWUuc2xpY2Uo
-MCwgNSl9IFNpbmdhcG9yZSB0aW1lPC9zcGFuPgogICAgICAgICAgICAgIDwv
-ZGl2PgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1z
-LWNlbnRlciBnYXAtMyB0ZXh0LWdyYXktNjAwIj4KICAgICAgICAgICAgICAg
-IDxNYXBQaW4gY2xhc3NOYW1lPSJoLTUgdy01IHRleHQtYmx1ZS02MDAiIC8+
-CiAgICAgICAgICAgICAgICA8c3Bhbj57c2VsZWN0ZWRDb3Vyc2UubG9jYXRp
-b259PC9zcGFuPgogICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAg
-IDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMyB0ZXh0
-LWdyYXktNjAwIj4KICAgICAgICAgICAgICAgIDxVc2VycyBjbGFzc05hbWU9
-ImgtNSB3LTUgdGV4dC1ibHVlLTYwMCIgLz4KICAgICAgICAgICAgICAgIDxz
-cGFuPntNYXRoLm1heCgwLCBzZWxlY3RlZENvdXJzZS5tYXhfcGFydGljaXBh
-bnRzIC0gc2VsZWN0ZWRDb3Vyc2UuY3VycmVudF9wYXJ0aWNpcGFudHMpfSAv
-IHtzZWxlY3RlZENvdXJzZS5tYXhfcGFydGljaXBhbnRzfSBhdmFpbGFibGU8
-L3NwYW4+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgPGRp
-diBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGdhcC0zIHRleHQtZ3Jh
-eS02MDAiPgogICAgICAgICAgICAgICAgPEF3YXJkIGNsYXNzTmFtZT0iaC01
-IHctNSB0ZXh0LWJsdWUtNjAwIiAvPgogICAgICAgICAgICAgICAgPHNwYW4+
-SW5zdHJ1Y3Rvcjoge3NlbGVjdGVkQ291cnNlLmluc3RydWN0b3J9PC9zcGFu
-PgogICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8L2Rpdj4KCiAg
-ICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGZsZXgtY29sIGdhcC0z
-IHNtOmZsZXgtcm93Ij4KICAgICAgICAgICAgICA8YSBocmVmPXtzZXNzaW9u
-RW5xdWlyeVVybChzZWxlY3RlZENvdXJzZSl9IHRhcmdldD0iX2JsYW5rIiBy
-ZWw9Im5vb3BlbmVyIG5vcmVmZXJyZXIiIG9uQ2xpY2s9eygpID0+IHRyYWNr
-V2hhdHNBcHBFbnF1aXJ5KHsgc291cmNlOiAnY2FsZW5kYXJfY291cnNlX21v
-ZGFsJywgY291cnNlTmFtZTogc2VsZWN0ZWRDb3Vyc2UudGl0bGUgfSl9IGNs
-YXNzTmFtZT0iZmxleC0xIGJnLWdyZWVuLTYwMCB0ZXh0LXdoaXRlIHB5LTMg
-cm91bmRlZC1sZyBmb250LXNlbWlib2xkIGhvdmVyOmJnLWdyZWVuLTcwMCB0
-cmFuc2l0aW9uLWNvbG9ycyB0ZXh0LWNlbnRlciI+RW5xdWlyZSBvbiBXaGF0
-c0FwcDwvYT4KICAgICAgICAgICAgICA8YnV0dG9uIAogICAgICAgICAgICAg
-ICAgdHlwZT0iYnV0dG9uIgogICAgICAgICAgICAgICAgYXV0b0ZvY3VzCiAg
-ICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiBzZXRTZWxlY3RlZENvdXJz
-ZShudWxsKX0KICAgICAgICAgICAgICAgIGNsYXNzTmFtZT0icHgtNiBweS0z
-IGJvcmRlciBib3JkZXItZ3JheS0zMDAgdGV4dC1ncmF5LTYwMCByb3VuZGVk
-LWxnIGhvdmVyOmJnLWdyYXktNTAgdHJhbnNpdGlvbi1jb2xvcnMiCiAgICAg
-ICAgICAgICAgPgogICAgICAgICAgICAgICAgQ2xvc2UKICAgICAgICAgICAg
-ICA8L2J1dHRvbj4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8L2Rp
-dj4KICAgICAgICA8L2Rpdj4KICAgICAgKX0KICAgIDwvc2VjdGlvbj4KICAp
-Owp9OwoKZXhwb3J0IGRlZmF1bHQgQ291cnNlQ2FsZW5kYXI7Cg==
+"use client"
+import React, { useState } from 'react';
+import { useEffect } from 'react';
+import { supabase } from '@/utils/supabase/client';
+import { Calendar, ChevronLeft, ChevronRight, MapPin, Clock, Users, MessageCircle, Award } from 'lucide-react';
+import { COURSE_DATE_ENQUIRY_URL, WHATSAPP_URL } from '@/lib/approved-course-details';
+import { trackWhatsAppEnquiry } from '@/lib/analytics';
+import { formatLocalDate } from '@/lib/date-utils';
+
+interface Course {
+  id: string;
+  title: string;
+  start_date: string;
+  end_date: string;
+  start_time: string;
+  end_time: string;
+  location: string;
+  current_participants: number;
+  max_participants: number;
+  price: string;
+  instructor: string;
+  category: string;
+  status: 'active' | 'cancelled' | 'completed';
+}
+
+const CourseCalendar = ({ dateEnquiryUrl = COURSE_DATE_ENQUIRY_URL, courseName = 'Course date enquiry' }: { dateEnquiryUrl?: string; courseName?: string }) => {
+  const [courses, setCourses] = useState<Course[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState(false);
+  const [currentDate, setCurrentDate] = useState(new Date());
+  const [selectedCourse, setSelectedCourse] = useState<Course | null>(null);
+
+  useEffect(() => {
+    fetchCourses();
+  }, []);
+
+  const fetchCourses = async () => {
+    try {
+      setLoading(true);
+      setLoadError(false);
+      const { data, error } = await supabase
+        .from('admin_courses')
+        .select('*')
+        .eq('status', 'active')
+        .order('start_date', { ascending: true });
+
+      if (error) throw error;
+      
+      // Transform data to match the expected format
+      const transformedCourses = (data || []).map(course => ({
+        ...course,
+        price: `SGD ${course.price}`,
+      }));
+      
+      setCourses(transformedCourses);
+    } catch (error) {
+      console.error('Error fetching courses:', error);
+      setLoadError(true);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const getCategoryColor = (category: string) => {
+    switch (category) {
+      case 'SSI Level 1': return 'bg-blue-500';
+      case 'SSI Level 2': return 'bg-green-500';
+      case 'Baby & Me': return 'bg-pink-500';
+      case 'Adult Instructor': return 'bg-purple-500';
+      case 'React Right': return 'bg-red-500';
+      default: return 'bg-gray-500';
+    }
+  };
+
+  const monthNames = [
+    "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November", "December"
+  ];
+
+  const daysOfWeek = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+
+  const getDaysInMonth = (date: Date) => {
+    return new Date(date.getFullYear(), date.getMonth() + 1, 0).getDate();
+  };
+
+  const getFirstDayOfMonth = (date: Date) => {
+    return new Date(date.getFullYear(), date.getMonth(), 1).getDay();
+  };
+
+  const isDateInRange = (date: string, startDate: string, endDate: string) => {
+    return date >= startDate && date <= endDate;
+  };
+
+  const getCoursesForDate = (date: string) => {
+    return courses.filter(course => 
+      isDateInRange(date, course.start_date, course.end_date)
+    );
+  };
+
+  const navigateMonth = (direction: 'prev' | 'next') => {
+    const offset = direction === 'next' ? 1 : -1;
+    setCurrentDate(prev => new Date(prev.getFullYear(), prev.getMonth() + offset, 1));
+  };
+
+  const renderCalendarDays = () => {
+    const daysInMonth = getDaysInMonth(currentDate);
+    const firstDay = getFirstDayOfMonth(currentDate);
+    const days = [];
+
+    // Empty cells for days before the first day of the month
+    for (let i = 0; i < firstDay; i++) {
+      days.push(
+        <div key={`empty-${i}`} className="h-24 border border-gray-200"></div>
+      );
+    }
+
+    // Days of the month
+    for (let day = 1; day <= daysInMonth; day++) {
+      const dateString = formatLocalDate(new Date(currentDate.getFullYear(), currentDate.getMonth(), day));
+      const coursesForDay = getCoursesForDate(dateString);
+      const isToday = dateString === formatLocalDate(new Date());
+
+      days.push(
+        <div 
+          key={day} 
+          className={`h-24 border border-gray-200 p-1 overflow-hidden ${isToday ? 'bg-blue-50 border-blue-300' : 'bg-white'}`}
+        >
+          <div className={`text-sm font-medium mb-1 ${isToday ? 'text-blue-600' : 'text-gray-900'}`}>
+            {day}
+          </div>
+          <div className="space-y-1">
+            {coursesForDay.slice(0, 2).map((course, index) => (
+              <button
+                type="button"
+                key={`${course.id}-${index}`}
+                onClick={() => setSelectedCourse(course)}
+                className={`${getCategoryColor(course.category)} w-full rounded p-1 text-left text-xs text-white transition-opacity hover:opacity-80`}
+                aria-label={`View ${course.title} details${course.start_time ? `, starts ${course.start_time}` : ''}`}
+              >
+                <div className="truncate font-medium">{course.title}</div>
+                {course.start_date === dateString && (
+                  <div className="text-xs opacity-90">{course.start_time}</div>
+                )}
+              </button>
+            ))}
+            {coursesForDay.length > 2 && (
+              <div className="text-xs text-gray-500 font-medium">
+                +{coursesForDay.length - 2} more
+              </div>
+            )}
+          </div>
+        </div>
+      );
+    }
+
+    return days;
+  };
+
+  const formatDateRange = (startDate: string, endDate: string) => {
+    const start = new Date(startDate);
+    const end = new Date(endDate);
+    
+    if (startDate === endDate) {
+      return start.toLocaleDateString('en-US', {
+        timeZone: 'Asia/Singapore',
+        weekday: 'long',
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric'
+      });
+    }
+    
+    return `${start.toLocaleDateString('en-US', {
+      timeZone: 'Asia/Singapore',
+      weekday: 'short',
+      month: 'short',
+      day: 'numeric'
+    })} - ${end.toLocaleDateString('en-US', {
+      timeZone: 'Asia/Singapore',
+      weekday: 'short',
+      month: 'short',
+      day: 'numeric',
+      year: 'numeric'
+    })}`;
+  };
+
+  const sessionEnquiryUrl = (course: Course) => {
+    const dates = formatDateRange(course.start_date, course.end_date);
+    const time = course.start_time.slice(0, 5);
+    const message = `Hi Penguin Academy, I’m interested in ${course.title} (${dates}, ${time} Singapore time). Could you confirm availability?`;
+    return `${WHATSAPP_URL}?text=${encodeURIComponent(message)}`;
+  };
+
+  const getStatusColor = (available: number, total: number) => {
+    const percentage = available / total;
+    if (percentage > 0.5) return 'text-green-600 bg-green-100';
+    if (percentage > 0.2) return 'text-yellow-600 bg-yellow-100';
+    return 'text-red-600 bg-red-100';
+  };
+
+  if (loading) {
+    return (
+      <section id="calendar" className="scroll-mt-20 bg-white py-16 sm:py-24 lg:py-28">
+        <div className="mx-auto max-w-5xl px-5 sm:px-8">
+          <div className="rounded-[2rem] border border-slate-200 bg-[#f7f8f6] px-7 py-12 text-center sm:px-14">
+            <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-teal-700 shadow-sm"><Calendar className="h-7 w-7" /></div>
+            <p className="mt-6 text-sm font-bold uppercase tracking-[0.22em] text-teal-800">Confirmed sessions</p>
+            <h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] text-[#0b2438] sm:text-5xl">Check the calendar or ask about a suitable date.</h2>
+            <p className="mx-auto mt-5 max-w-3xl text-lg leading-8 text-slate-600">Training runs daily, including weekends. Send us your preferred course and date to check availability.</p>
+            <div className="mt-7 flex items-center justify-center gap-3 text-sm text-slate-500" aria-live="polite">
+              <div className="h-5 w-5 animate-spin rounded-full border-2 border-slate-200 border-b-teal-700" />
+              Loading confirmed dates…
+            </div>
+            <a href={dateEnquiryUrl} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_loading_state', courseName })} className="mt-7 inline-flex w-full justify-center rounded-full bg-[#0b2438] px-7 py-4 font-bold text-white transition hover:bg-teal-800 sm:w-auto">Ask about dates on WhatsApp</a>
+          </div>
+        </div>
+      </section>
+    );
+  }
+
+  if (loadError) {
+    return (
+      <section id="calendar" className="scroll-mt-20 bg-white py-16 sm:py-24 lg:py-28">
+        <div className="mx-auto max-w-5xl px-5 sm:px-8">
+          <div className="rounded-[2rem] border border-amber-200 bg-amber-50 px-7 py-12 text-center sm:px-14">
+            <Calendar className="mx-auto h-12 w-12 text-amber-700" />
+            <h2 className="mt-5 text-3xl font-semibold tracking-tight text-[#0b2438]">Request your preferred training date</h2>
+            <p className="mx-auto mt-4 max-w-2xl leading-7 text-slate-600">The live calendar is temporarily unavailable. Training runs daily, including weekends. Send us your preferred dates so we can confirm the session time and place.</p>
+            <a href={dateEnquiryUrl} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_error_state', courseName })} className="mt-7 inline-flex rounded-full bg-[#0b2438] px-7 py-4 font-bold text-white hover:bg-teal-800">Check dates on WhatsApp</a>
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  if (courses.length === 0) {
+    return (
+      <section id="calendar" className="scroll-mt-20 bg-white py-16 sm:py-24 lg:py-28">
+        <div className="mx-auto max-w-5xl px-5 sm:px-8">
+          <div className="relative overflow-hidden rounded-[2rem] bg-[#dff5f1] px-7 py-14 text-center sm:px-14 sm:py-16">
+            <div className="absolute -right-16 -top-20 h-56 w-56 rounded-full bg-cyan-300/20 blur-3xl" />
+            <div className="relative">
+              <div className="mx-auto mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-teal-700 shadow-sm"><Calendar className="h-7 w-7" /></div>
+              <p className="text-sm font-bold uppercase tracking-[0.22em] text-teal-800">Plan your training</p>
+              <h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] text-[#0b2438] sm:text-5xl">Courses run every day.</h2>
+              <p className="mx-auto mt-5 max-w-3xl text-lg leading-8 text-slate-600">You can request a weekday or weekend. Message us with your preferred course and date so we can confirm a place.</p>
+              <a href={dateEnquiryUrl} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_empty_state', courseName })} className="mt-8 inline-flex w-full justify-center rounded-full bg-[#0b2438] px-7 py-4 font-bold text-white transition hover:bg-teal-800 sm:w-auto">Check dates on WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    );
+  }
+
+  return (
+    <section id="calendar" className="scroll-mt-20 bg-white py-16 sm:py-24 lg:py-28">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <Calendar className="h-12 w-12 text-blue-600 mx-auto mb-4" />
+          <h2 className="mb-4 text-3xl font-bold text-gray-900 sm:text-4xl">
+            Course <span className="text-blue-600">Calendar</span>
+          </h2>
+          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            Training runs daily. Select a listed session to see its details, or contact us about your preferred course and date.
+          </p>
+        </div>
+
+        <div className="grid gap-4 md:hidden" aria-label="Upcoming course agenda">
+          {courses.map((course) => (
+            <button
+              type="button"
+              key={course.id}
+              onClick={() => setSelectedCourse(course)}
+              className="rounded-2xl border border-slate-200 bg-[#f7f8f6] p-5 text-left shadow-sm transition hover:border-teal-300 hover:bg-white"
+            >
+              <span className="flex items-start justify-between gap-4">
+                <span>
+                  <span className="text-xs font-bold uppercase tracking-[0.16em] text-teal-700">{course.category}</span>
+                  <span className="mt-2 block text-xl font-bold text-[#0b2438]">{course.title}</span>
+                </span>
+                <span className="whitespace-nowrap rounded-full bg-white px-3 py-2 text-xs font-bold text-teal-800 shadow-sm">{course.price}</span>
+              </span>
+              <span className="mt-5 grid gap-3 text-sm text-slate-600">
+                <span className="flex items-start gap-3"><Calendar className="mt-0.5 h-4 w-4 flex-none text-teal-700" />{formatDateRange(course.start_date, course.end_date)}</span>
+                <span className="flex items-start gap-3"><Clock className="mt-0.5 h-4 w-4 flex-none text-teal-700" />{course.start_time.slice(0, 5)} – {course.end_time.slice(0, 5)} Singapore time</span>
+                <span className="flex items-start gap-3"><MapPin className="mt-0.5 h-4 w-4 flex-none text-teal-700" />{course.location}</span>
+              </span>
+              <span className="mt-5 inline-flex font-bold text-teal-800">View availability →</span>
+            </button>
+          ))}
+        </div>
+
+        <div className="hidden overflow-x-auto rounded-2xl bg-white shadow-lg md:block">
+          <div className="min-w-[760px]">
+          {/* Calendar Header */}
+          <div className="bg-blue-600 text-white p-6">
+            <div className="flex items-center justify-between">
+              <button
+                onClick={() => navigateMonth('prev')}
+                className="p-2 hover:bg-blue-700 rounded-lg transition-colors"
+                aria-label="Previous month"
+              >
+                <ChevronLeft className="h-5 w-5" />
+              </button>
+              
+              <h3 className="text-2xl font-bold">
+                {monthNames[currentDate.getMonth()]} {currentDate.getFullYear()}
+              </h3>
+              
+              <button
+                onClick={() => navigateMonth('next')}
+                className="p-2 hover:bg-blue-700 rounded-lg transition-colors"
+                aria-label="Next month"
+              >
+                <ChevronRight className="h-5 w-5" />
+              </button>
+            </div>
+          </div>
+
+          {/* Days of Week Header */}
+          <div className="grid grid-cols-7 bg-gray-100">
+            {daysOfWeek.map(day => (
+              <div key={day} className="p-4 text-center font-semibold text-gray-700 border-r border-gray-200 last:border-r-0">
+                {day}
+              </div>
+            ))}
+          </div>
+
+          {/* Calendar Grid */}
+          <div className="grid grid-cols-7">
+            {renderCalendarDays()}
+          </div>
+          </div>
+        </div>
+
+        {/* Legend */}
+        <div className="mt-8 hidden rounded-xl bg-white p-6 shadow-lg md:block">
+          <h4 className="text-lg font-bold text-gray-900 mb-4">Course Legend</h4>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+            <div className="flex items-center gap-2">
+              <div className="w-4 h-4 bg-blue-500 rounded"></div>
+              <span className="text-sm text-gray-700">SSI Level 1</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <div className="w-4 h-4 bg-green-500 rounded"></div>
+              <span className="text-sm text-gray-700">SSI Level 2</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <div className="w-4 h-4 bg-pink-500 rounded"></div>
+              <span className="text-sm text-gray-700">Baby & Me</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <div className="w-4 h-4 bg-purple-500 rounded"></div>
+              <span className="text-sm text-gray-700">Adult Instructor</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <div className="w-4 h-4 bg-red-500 rounded"></div>
+              <span className="text-sm text-gray-700">React Right</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      {/* Course Detail Modal */}
+      {selectedCourse && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-50 p-4" role="presentation" onKeyDown={(event) => { if (event.key === 'Escape') setSelectedCourse(null) }}>
+          <div className="max-h-[90vh] w-full max-w-lg overflow-y-auto rounded-2xl bg-white p-8" role="dialog" aria-modal="true" aria-labelledby="course-dialog-title">
+            <div className="flex justify-between items-start mb-6">
+              <div>
+                <h3 id="course-dialog-title" className="text-2xl font-bold text-gray-900 mb-2">{selectedCourse.title}</h3>
+                <div className="flex items-center gap-2 text-blue-600 font-semibold">
+                  <Award className="h-5 w-5" />
+                  <span className="text-2xl">{selectedCourse.price}</span>
+                </div>
+              </div>
+              <div className={`px-3 py-1 rounded-full text-sm font-semibold ${getStatusColor(selectedCourse.max_participants - selectedCourse.current_participants, selectedCourse.max_participants)}`}>
+                {Math.max(0, selectedCourse.max_participants - selectedCourse.current_participants)} spots left
+              </div>
+            </div>
+
+            <div className="space-y-4 mb-8">
+              <div className="flex items-center gap-3 text-gray-600">
+                <Calendar className="h-5 w-5 text-blue-600" />
+                <span>{formatDateRange(selectedCourse.start_date, selectedCourse.end_date)}</span>
+              </div>
+              <div className="flex items-center gap-3 text-gray-600">
+                <Clock className="h-5 w-5 text-blue-600" />
+                <span>{selectedCourse.start_time.slice(0, 5)} – {selectedCourse.end_time.slice(0, 5)} Singapore time</span>
+              </div>
+              <div className="flex items-center gap-3 text-gray-600">
+                <MapPin className="h-5 w-5 text-blue-600" />
+                <span>{selectedCourse.location}</span>
+              </div>
+              <div className="flex items-center gap-3 text-gray-600">
+                <Users className="h-5 w-5 text-blue-600" />
+                <span>{Math.max(0, selectedCourse.max_participants - selectedCourse.current_participants)} / {selectedCourse.max_participants} available</span>
+              </div>
+              <div className="flex items-center gap-3 text-gray-600">
+                <Award className="h-5 w-5 text-blue-600" />
+                <span>Instructor: {selectedCourse.instructor}</span>
+              </div>
+            </div>
+
+            <div className="flex flex-col gap-3 sm:flex-row">
+              <a href={sessionEnquiryUrl(selectedCourse)} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_course_modal', courseName: selectedCourse.title })} className="flex-1 bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700 transition-colors text-center">Enquire on WhatsApp</a>
+              <button 
+                type="button"
+                autoFocus
+                onClick={() => setSelectedCourse(null)}
+                className="px-6 py-3 border border-gray-300 text-gray-600 rounded-lg hover:bg-gray-50 transition-colors"
+              >
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+    </section>
+  );
+};
+
+export default CourseCalendar;
