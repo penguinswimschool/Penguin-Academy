@@ -1,6 +1,7 @@
 import { BookOpen, ClipboardCheck, GraduationCap, Waves } from 'lucide-react';
 import { photoFraming } from '@/lib/photo-framing'
 import Image from 'next/image';
+import Link from 'next/link';
 
 const steps = [
   {
@@ -42,6 +43,12 @@ export default function TrainingJourney() {
             <p className="mt-5 text-lg leading-8 text-slate-600">
               Certification is awarded after all applicable SSI learning, assessment and apprenticeship requirements are completed—not simply after attending one training day.
             </p>
+            <Link
+              href="/blog/how-to-become-certified-swimming-instructor-singapore"
+              className="mt-3 inline-flex min-h-11 items-center font-semibold text-teal-800 underline underline-offset-4 hover:text-teal-600"
+            >
+              How to become a swimming instructor in Singapore
+            </Link>
             <figure className="relative mt-9 min-h-[340px] overflow-hidden rounded-[1.75rem] bg-slate-200 shadow-[0_18px_50px_rgba(11,36,56,0.1)] sm:min-h-[420px]">
               <Image
                 src="/academy-instructor-development.jpg"
