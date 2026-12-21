@@ -23,7 +23,13 @@ interface Course {
   status: 'active' | 'cancelled' | 'completed';
 }
 
-const CourseCalendar = ({ dateEnquiryUrl = COURSE_DATE_ENQUIRY_URL, courseName = 'Course date enquiry' }: { dateEnquiryUrl?: string; courseName?: string }) => {
+interface CourseCalendarProps {
+  dateEnquiryUrl?: string;
+  courseName?: string;
+  candidateSegment?: string;
+}
+
+const CourseCalendar = ({ dateEnquiryUrl = COURSE_DATE_ENQUIRY_URL, courseName = 'Course date enquiry', candidateSegment }: CourseCalendarProps) => {
   const [courses, setCourses] = useState<Course[]>([]);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState(false);
@@ -211,7 +217,7 @@ const CourseCalendar = ({ dateEnquiryUrl = COURSE_DATE_ENQUIRY_URL, courseName =
               <div className="h-5 w-5 animate-spin rounded-full border-2 border-slate-200 border-b-teal-700" />
               Loading confirmed dates…
             </div>
-            <a href={dateEnquiryUrl} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_loading_state', courseName })} className="mt-7 inline-flex w-full justify-center rounded-full bg-[#0b2438] px-7 py-4 font-bold text-white transition hover:bg-teal-800 sm:w-auto">Ask about dates on WhatsApp</a>
+            <a href={dateEnquiryUrl} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_loading_state', courseName, candidateSegment })} className="mt-7 inline-flex w-full justify-center rounded-full bg-[#0b2438] px-7 py-4 font-bold text-white transition hover:bg-teal-800 sm:w-auto">Ask about dates on WhatsApp</a>
           </div>
         </div>
       </section>
@@ -226,7 +232,7 @@ const CourseCalendar = ({ dateEnquiryUrl = COURSE_DATE_ENQUIRY_URL, courseName =
             <Calendar className="mx-auto h-12 w-12 text-amber-700" />
             <h2 className="mt-5 text-3xl font-semibold tracking-tight text-[#0b2438]">Request your preferred training date</h2>
             <p className="mx-auto mt-4 max-w-2xl leading-7 text-slate-600">The live calendar is temporarily unavailable. Training runs daily, including weekends. Send us your preferred dates so we can confirm the session time and place.</p>
-            <a href={dateEnquiryUrl} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_error_state', courseName })} className="mt-7 inline-flex rounded-full bg-[#0b2438] px-7 py-4 font-bold text-white hover:bg-teal-800">Check dates on WhatsApp</a>
+            <a href={dateEnquiryUrl} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_error_state', courseName, candidateSegment })} className="mt-7 inline-flex rounded-full bg-[#0b2438] px-7 py-4 font-bold text-white hover:bg-teal-800">Check dates on WhatsApp</a>
           </div>
         </div>
       </section>
@@ -244,7 +250,7 @@ const CourseCalendar = ({ dateEnquiryUrl = COURSE_DATE_ENQUIRY_URL, courseName =
               <p className="text-sm font-bold uppercase tracking-[0.22em] text-teal-800">Plan your training</p>
               <h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] text-[#0b2438] sm:text-5xl">Courses run every day.</h2>
               <p className="mx-auto mt-5 max-w-3xl text-lg leading-8 text-slate-600">You can request a weekday or weekend. Message us with your preferred course and date so we can confirm a place.</p>
-              <a href={dateEnquiryUrl} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_empty_state', courseName })} className="mt-8 inline-flex w-full justify-center rounded-full bg-[#0b2438] px-7 py-4 font-bold text-white transition hover:bg-teal-800 sm:w-auto">Check dates on WhatsApp</a>
+              <a href={dateEnquiryUrl} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_empty_state', courseName, candidateSegment })} className="mt-8 inline-flex w-full justify-center rounded-full bg-[#0b2438] px-7 py-4 font-bold text-white transition hover:bg-teal-800 sm:w-auto">Check dates on WhatsApp</a>
             </div>
           </div>
         </div>
@@ -403,7 +409,7 @@ const CourseCalendar = ({ dateEnquiryUrl = COURSE_DATE_ENQUIRY_URL, courseName =
             </div>
 
             <div className="flex flex-col gap-3 sm:flex-row">
-              <a href={sessionEnquiryUrl(selectedCourse)} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_course_modal', courseName: selectedCourse.title })} className="flex-1 bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700 transition-colors text-center">Enquire on WhatsApp</a>
+              <a href={sessionEnquiryUrl(selectedCourse)} target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppEnquiry({ source: 'calendar_course_modal', courseName: selectedCourse.title, candidateSegment })} className="flex-1 bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700 transition-colors text-center">Enquire on WhatsApp</a>
               <button 
                 type="button"
                 autoFocus
