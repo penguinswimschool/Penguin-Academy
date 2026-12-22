@@ -304,7 +304,7 @@ function StaticArticle({ article }: { article: BlogArticle }) {
 
             <section className="mt-14 rounded-2xl border border-slate-200 bg-white p-7" aria-labelledby="sources-title">
               <h2 id="sources-title" className="text-xl font-bold text-[#0b2438]">Official sources</h2>
-              <p className="mt-2 text-sm leading-6 text-slate-500">Course standards and external requirements can change. These primary sources were checked when this guide was updated.</p>
+              <p className="mt-2 text-sm leading-6 text-slate-500">Check the current course standards and external requirements with the sources below.</p>
               <ul className="mt-5 space-y-3">{article.sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-start gap-2 font-semibold text-teal-700 hover:text-teal-900"><ExternalLink className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />{source.label}</a></li>)}</ul>
               <p className="mt-5 text-sm text-slate-500">Last updated {formatDate(article.updatedAt)}.</p>
             </section>
