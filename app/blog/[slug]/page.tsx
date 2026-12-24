@@ -237,28 +237,47 @@ function StaticArticle({ article }: { article: BlogArticle }) {
             </dl>
 
             <div className="mt-16 space-y-14">
-              {article.sections.map((section) => (
+              {article.sections.map(({ comparison, ...section }) => (
                 <section key={section.id} id={section.id} className="scroll-mt-28">
                   <h2 className="text-3xl font-semibold tracking-[-0.035em] text-[#0b2438] sm:text-4xl">{section.title}</h2>
                   {section.paragraphs?.map((paragraph) => <p key={paragraph} className="mt-5 text-lg leading-8 text-slate-700">{paragraph}</p>)}
                   {section.bullets && <ul className="mt-6 space-y-4">{section.bullets.map((bullet) => <li key={bullet} className="flex gap-3 text-lg leading-8 text-slate-700"><CheckCircle2 className="mt-1.5 h-5 w-5 shrink-0 text-teal-700" aria-hidden="true" /><span>{bullet}</span></li>)}</ul>}
-                  {section.comparison && (
-                    <div className="mt-7 overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
-                      <table className="w-full min-w-[720px] border-collapse text-left">
-                        <thead className="bg-[#0b2438] text-white">
-                          <tr>{section.comparison.columns.map((column) => <th key={column} scope="col" className="px-5 py-4 text-sm font-bold tracking-wide">{column}</th>)}</tr>
-                        </thead>
-                        <tbody className="divide-y divide-slate-200">
-                          {section.comparison.rows.map(([question, ssi, nroc]) => (
-                            <tr key={question} className="align-top">
-                              <th scope="row" className="w-1/4 bg-slate-50 px-5 py-4 font-bold text-[#0b2438]">{question}</th>
-                              <td className="w-[37.5%] px-5 py-4 leading-7 text-slate-700">{ssi}</td>
-                              <td className="w-[37.5%] px-5 py-4 leading-7 text-slate-700">{nroc}</td>
-                            </tr>
-                          ))}
-                        </tbody>
-                      </table>
-                    </div>
+                  {comparison && (
+                    <>
+                      <ul aria-label={section.title} className="mt-7 grid gap-4 sm:grid-cols-2 lg:hidden">
+                        {comparison.rows.map(([topic, first, second]) => (
+                          <li key={topic} className="min-w-0 rounded-2xl border border-slate-200 bg-white p-5">
+                            <h3 className="text-lg font-semibold text-[#0b2438]">{topic}</h3>
+                            <dl className="mt-4 space-y-4">
+                              <div>
+                                <dt className="text-sm font-semibold text-teal-800">{comparison.columns[1]}</dt>
+                                <dd className="mt-1 leading-7 text-slate-700">{first}</dd>
+                              </div>
+                              <div>
+                                <dt className="text-sm font-semibold text-teal-800">{comparison.columns[2]}</dt>
+                                <dd className="mt-1 leading-7 text-slate-700">{second}</dd>
+                              </div>
+                            </dl>
+                          </li>
+                        ))}
+                      </ul>
+                      <div className="mt-7 hidden overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm lg:block">
+                        <table className="w-full min-w-[720px] border-collapse text-left">
+                          <thead className="bg-[#0b2438] text-white">
+                            <tr>{comparison.columns.map((column) => <th key={column} scope="col" className="px-5 py-4 text-sm font-bold tracking-wide">{column}</th>)}</tr>
+                          </thead>
+                          <tbody className="divide-y divide-slate-200">
+                            {comparison.rows.map(([question, ssi, nroc]) => (
+                              <tr key={question} className="align-top">
+                                <th scope="row" className="w-1/4 bg-slate-50 px-5 py-4 font-bold text-[#0b2438]">{question}</th>
+                                <td className="w-[37.5%] px-5 py-4 leading-7 text-slate-700">{ssi}</td>
+                                <td className="w-[37.5%] px-5 py-4 leading-7 text-slate-700">{nroc}</td>
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    </>
                   )}
                   {section.link && (
                     <Link href={section.link.href} className="mt-4 inline-flex py-2 font-semibold text-teal-800 underline underline-offset-4 hover:text-teal-950">{section.link.label}</Link>
@@ -304,7 +323,7 @@ function StaticArticle({ article }: { article: BlogArticle }) {
 
             <section className="mt-14 rounded-2xl border border-slate-200 bg-white p-7" aria-labelledby="sources-title">
               <h2 id="sources-title" className="text-xl font-bold text-[#0b2438]">Official sources</h2>
-              <p className="mt-2 text-sm leading-6 text-slate-500">Course standards and external requirements can change. These primary sources were checked when this guide was updated.</p>
+              <p className="mt-2 text-sm leading-6 text-slate-500">Check the current course standards and external requirements with the sources below.</p>
               <ul className="mt-5 space-y-3">{article.sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-start gap-2 font-semibold text-teal-700 hover:text-teal-900"><ExternalLink className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />{source.label}</a></li>)}</ul>
               <p className="mt-5 text-sm text-slate-500">Last updated {formatDate(article.updatedAt)}.</p>
             </section>
