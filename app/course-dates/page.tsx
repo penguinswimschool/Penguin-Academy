@@ -38,17 +38,19 @@ export default async function CourseDatesPage({ searchParams }: {
     ? `${WHATSAPP_URL}?text=${encodeURIComponent(enquiryMessage)}`
     : COURSE_DATE_ENQUIRY_URL
 
-  const dateDescription = isBabyVisit
-    ? 'Share your arrival and departure dates so we can check which Baby Swim Teacher training and supervised lessons fit your visit.'
-    : courseName
-      ? `Ask about a weekday or weekend for ${courseName}. We’ll confirm availability and the session time with you.`
-      : 'Choose a weekday or weekend and tell us which course you’d like to attend. We’ll confirm availability and the session time with you.'
+  const dateDescription = isLevelOne
+    ? 'Choose a training day for SSI Swim Teacher Level 1. This is not your certification date. You also need to complete the required learning, evaluations, assessment and supervised teaching.'
+    : isBabyVisit
+      ? 'Share your arrival and departure dates so we can check which Baby Swim Teacher training and supervised lessons fit your visit.'
+      : courseName
+        ? `Ask about a weekday or weekend for ${courseName}. We’ll confirm availability and the session time with you.`
+        : 'Choose a weekday or weekend and tell us which course you’d like to attend. We’ll confirm availability and the session time with you.'
 
   return (
     <div className="min-h-screen bg-white">
       <Header />
       <main id="main-content">
-        <InteriorPageHero eyebrow="Course dates" title="Swim teacher courses run every day in Singapore." description={dateDescription} primaryHref={enquiryUrl} primaryLabel={isBabyVisit ? 'Check dates for my visit' : 'Check my preferred date'} primaryTrackingSource="course_dates_hero" primaryCourseName={courseName} primaryCandidateSegment={candidateSegment} secondaryHref="#calendar" secondaryLabel="View calendar" />
+        <InteriorPageHero eyebrow="Course dates" title="Swim teacher courses run every day in Singapore." description={dateDescription} primaryHref={enquiryUrl} primaryLabel={isBabyVisit ? 'Check dates for my visit' : 'Check my preferred date'} primaryTrackingSource="course_dates_hero" primaryCourseName={courseName} primaryCandidateSegment={candidateSegment} secondaryHref="#course-choice" secondaryLabel="Choose course and view calendar" />
         <section className="bg-[#f6f4ee] py-16 sm:py-20">
           <div className="mx-auto grid max-w-7xl gap-5 px-5 sm:px-8 md:grid-cols-3 lg:px-10">
             {[
@@ -67,6 +69,32 @@ export default async function CourseDatesPage({ searchParams }: {
             ))}
           </div>
         </section>
+        <nav id="course-choice" aria-label="Choose a course for your date enquiry" className="scroll-mt-20 mx-auto max-w-7xl px-5 py-8 sm:px-8 lg:px-10">
+          <h2 className="text-2xl font-semibold text-[#0b2438]">
+            {courseName ? `Date enquiry: ${courseName}` : 'Which course are you interested in?'}
+          </h2>
+          <p className="mt-3 text-slate-700">
+            Choose a course to update the preferred-date message. The calendar shows all courses, so check the session title before you enquire.
+          </p>
+          {isLevelOne && (
+            <Link href="/courses/ssi-swim-teacher-level-1" className="mt-3 inline-flex font-semibold text-teal-800 underline underline-offset-4">
+              Review all Level 1 requirements
+            </Link>
+          )}
+          <ul className="mt-4 flex flex-wrap gap-4">
+            {courseLinks.filter(item => item.href.startsWith('/courses/')).map(item => (
+              <li key={item.href}>
+                <Link
+                  href={item.label === courseName && isBabyVisit ? '/course-dates?course=baby-and-me-swim-teacher&visit=international' : `/course-dates?course=${item.href.slice('/courses/'.length)}`}
+                  aria-current={item.label === courseName ? 'page' : undefined}
+                  className="inline-flex py-2 font-semibold text-teal-800 underline underline-offset-4 aria-[current=page]:text-slate-900"
+                >
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
         <CourseCalendar courseName={courseName} dateEnquiryUrl={enquiryUrl} candidateSegment={candidateSegment} />
         <section className="bg-[#dff5f1] py-16 sm:py-20"><div className="mx-auto max-w-5xl px-5 sm:px-8"><h2 className="text-3xl font-semibold tracking-tight text-[#0b2438]">Before your date is confirmed</h2><div className="mt-7 grid gap-4 sm:grid-cols-2">{['Choose the course pathway that matches your experience.', 'Share your preferred dates and availability with the Academy.', 'Review the course requirements and completion pathway.', 'Receive confirmation before making training arrangements.'].map(item=><p key={item} className="flex gap-3 rounded-2xl bg-white p-5 text-slate-700"><CheckCircle className="mt-0.5 h-5 w-5 flex-none text-teal-600" />{item}</p>)}</div></div></section>
       </main>
