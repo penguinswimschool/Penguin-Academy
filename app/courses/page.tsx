@@ -119,6 +119,12 @@ export default function CoursesPage() {
                 </tr>)}</tbody>
               </table>
             </div>
+            <Link
+              href="/courses/penguin-pro-swim-teacher-pathway"
+              className="mt-4 inline-flex min-h-12 items-center font-semibold text-cyan-200 underline underline-offset-4 hover:text-white"
+            >
+              Compare the two-course swim teacher bundle (SGD 2,888)
+            </Link>
             <div id="course-next-step" className="mt-8 grid gap-6 rounded-2xl border border-white/15 bg-white/5 p-6 sm:p-8 lg:grid-cols-[1fr_auto] lg:items-center">
               <div>
                 <h3 className="text-2xl font-semibold tracking-tight">Check your pathway and dates.</h3>
