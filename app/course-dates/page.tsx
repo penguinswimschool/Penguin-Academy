@@ -22,9 +22,10 @@ export default async function CourseDatesPage({ searchParams }: {
   searchParams: Promise<{ course?: string | string[]; visit?: string | string[] }>
 }) {
   const { course, visit } = await searchParams
-  const courseName = typeof course === 'string'
-    ? courseLinks.find(item => item.href === `/courses/${course}`)?.label
+  const selectedCourse = typeof course === 'string'
+    ? courseLinks.find(item => item.href === `/courses/${course}`)
     : undefined
+  const courseName = selectedCourse?.label
   const isLevelOne = course === 'ssi-swim-teacher-level-1'
   const isBabyVisit = course === 'baby-and-me-swim-teacher' && visit === 'international'
   const candidateSegment = isBabyVisit ? 'international' : undefined
@@ -68,7 +69,28 @@ export default async function CourseDatesPage({ searchParams }: {
           </div>
         </section>
         <CourseCalendar courseName={courseName} dateEnquiryUrl={enquiryUrl} candidateSegment={candidateSegment} />
-        <section className="bg-[#dff5f1] py-16 sm:py-20"><div className="mx-auto max-w-5xl px-5 sm:px-8"><h2 className="text-3xl font-semibold tracking-tight text-[#0b2438]">Before your date is confirmed</h2><div className="mt-7 grid gap-4 sm:grid-cols-2">{['Choose the course pathway that matches your experience.', 'Share your preferred dates and availability with the Academy.', 'Review the course requirements and completion pathway.', 'Receive confirmation before making training arrangements.'].map(item=><p key={item} className="flex gap-3 rounded-2xl bg-white p-5 text-slate-700"><CheckCircle className="mt-0.5 h-5 w-5 flex-none text-teal-600" />{item}</p>)}</div></div></section>
+        <section className="bg-[#dff5f1] py-16 sm:py-20">
+          <div className="mx-auto max-w-5xl px-5 sm:px-8">
+            <h2 className="text-3xl font-semibold tracking-tight text-[#0b2438]">Before your date is confirmed</h2>
+            <div className="mt-7 grid gap-4 sm:grid-cols-2">
+              {[
+                { text: 'Choose the course pathway that matches your experience.' },
+                { text: 'Share your preferred dates and availability with the Academy.' },
+                { text: courseName ? `Review ${courseName} fees and requirements` : 'Compare course fees and requirements', href: selectedCourse?.href ?? '/courses' },
+                { text: 'Receive confirmation before making training arrangements.' },
+              ].map(step => (
+                <div key={step.text} className="flex items-center gap-3 rounded-2xl bg-white p-5 text-slate-700">
+                  <CheckCircle aria-hidden="true" className="h-5 w-5 flex-none text-teal-600" />
+                  {step.href ? (
+                    <Link href={step.href} className="inline-flex min-h-12 items-center font-semibold text-teal-800 underline underline-offset-4 hover:text-teal-600">
+                      {step.text}
+                    </Link>
+                  ) : <span>{step.text}</span>}
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
       </main>
       <Footer />
       <WhatsAppButton courseName={courseName} href={enquiryUrl} candidateSegment={candidateSegment} />
