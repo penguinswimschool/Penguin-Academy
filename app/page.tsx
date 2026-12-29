@@ -46,7 +46,7 @@ export default function HomePage() {
       <Header />
       <main id="main-content">
         <Hero />
-        <CourseList />
+        <CourseList showInstructorGuide />
         <TrainingJourney />
         <AcademyTeam />
         <MentorshipCareer />

@@ -26,13 +26,21 @@ const coursePhotos: Record<string, { src: string; alt: string }> = {
   '/courses/react-right-cpr-aed-first-aid': { src: '/academy-coach-community.jpg', alt: 'Penguin coaches in a group learning discussion' },
 };
 
-const CourseList: React.FC = () => (
+const CourseList = ({ showInstructorGuide = false }: { showInstructorGuide?: boolean }) => (
   <section id="courses" className="academy-marketing scroll-mt-20 bg-[#f6f4ee] py-16 sm:py-24 lg:py-28">
     <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
       <div className="mb-14 max-w-3xl">
         <p className="text-sm font-bold uppercase tracking-[0.22em] text-teal-700">Choose your pathway</p>
         <h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] text-[#0b2438] sm:text-5xl">Professional courses, clearly structured.</h2>
         <p className="mt-5 text-lg leading-8 text-slate-600">Each teacher course combines an instructor-led training day with the required digital learning, assessments and programme-specific apprenticeship before certification.</p>
+        {showInstructorGuide && (
+          <Link
+            href="/blog/how-to-become-certified-swimming-instructor-singapore"
+            className="mt-3 inline-flex min-h-11 items-center font-semibold text-teal-800 underline underline-offset-4 hover:text-teal-600"
+          >
+            How to become a swimming instructor in Singapore
+          </Link>
+        )}
       </div>
       <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
         {courses.map((course) => {
