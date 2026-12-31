@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import CourseDatesLink from '@/components/CourseDatesLink'
 import Link from 'next/link'
 import Image from 'next/image'
@@ -17,7 +18,7 @@ interface PremiumCoursePageProps {
   title: string
   description: string
   price: string
-  priceNote: string
+  priceNote: ReactNode
   directAnswer: string
   facts: Fact[]
   suitableFor: string[]

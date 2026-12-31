@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import PremiumCoursePage from '@/components/PremiumCoursePage'
 import { COURSE_STANDARDS, certCourseIncludes } from '@/lib/approved-course-details'
 import { buildCourseMetadata } from '@/lib/course-metadata'
@@ -29,7 +30,9 @@ export default function SSILevel2Page() {
     title="SSI Swim Teacher Level 2 in Singapore."
     description="Develop stronger stroke teaching, correction and class-progression skills for intermediate and advanced learners."
     price="SGD 1,688"
-    priceNote="Includes full SSI React Right. SSI Swim Teacher Level 1 is required before this pathway."
+    priceNote={
+      <>Includes full SSI React Right. <Link href="/courses/ssi-swim-teacher-level-1" className="font-semibold text-cyan-200 underline underline-offset-4 hover:text-white">SSI Swim Teacher Level 1</Link> is required before this pathway.</>
+    }
     directAnswer="SSI Swim Teacher Level 2 is the progression pathway for qualified Level 1 teachers. SSI recommends 23–27 hours and a supervised apprenticeship of four Intermediate and two Advanced lessons."
     facts={[
       { label: 'Minimum age', value: COURSE_STANDARDS.level2.minimumAge },
