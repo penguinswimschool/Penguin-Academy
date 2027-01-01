@@ -313,7 +313,7 @@ export const blogArticles: BlogArticle[] = [
   {
     slug: 'how-to-become-certified-swimming-instructor-singapore',
     title: 'How to Become a Certified Swimming Instructor in Singapore',
-    seoTitle: 'How to Become a Swimming Instructor in Singapore | 2026 Guide',
+    seoTitle: 'How to Become a Certified Swimming Instructor in Singapore',
     description: 'A practical guide to SSI swim teacher certification, apprenticeships and the separate venue or employer requirements that may apply in Singapore.',
     excerpt: 'Understand the SSI Level 1 pathway, practical requirements and the additional credentials that some Singapore teaching settings may require.',
     publishedAt: '2026-10-13T09:00:00+08:00',
